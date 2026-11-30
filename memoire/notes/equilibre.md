@@ -1,12 +1,12 @@
-_Mis à jour : 2026-11-27 09:02 (Paris)_
+_Mis à jour : 2026-11-30 09:02 (Paris)_
 
-_Mis à jour : 2026-11-27 09:02 (Paris) - Séance de Préparation_
+_Mis à jour : 2026-11-30 09:02 (Paris) - Séance de Préparation_
 
 Analyste Équilibre - Carnet de Bord
 
 1. État du Portefeuille & Allocation Sectorielle :
 - Nombre de positions : 10 / 10 (Plafond maximal atteint).
-- Liquidités : 43 376.88 USD (~44,6 % du portefeuille total).
+- Liquidités : 43 376.88 USD (~44,4 % du portefeuille total).
 - Répartition par secteur :
   - Services financiers : 17,4 % (V, SPGI, BLK)
   - Santé : 10,8 % (ABBV, GILD)
@@ -17,14 +17,14 @@ Analyste Équilibre - Carnet de Bord
   - Services de communication : 4,9 % (DIS)
 
 2. Diagnostic & Performance des Lignes :
-- Excellente résilience du portefeuille dans un marché en correction (SPY -6,9 % sur 1 mois, QQQ -12,1 % sur 1 mois) :
-  - 100 % des positions sont dans le vert : PG (+7,8 %), DIS (+7,3 %), DUK (+6,5 %), AAPL (+3,5 %), SPGI (+3,2 %), V (+2,0 %), ABBV (+1,3 %), LIN (+0,9 %), GILD (+0,8 %), BLK (+0,2 %).
-- Structure technique : Tous les titres gravitent au-dessus de leurs supports majeurs (SMA50 / SMA200). LIN et BLK ont confirmé leur rebond technique sain.
+- 100 % des positions du portefeuille sont en plus-value :
+  - DIS (+8,9 %), PG (+7,5 %), DUK (+6,5 %), AAPL (+4,5 %), V (+3,3 %), SPGI (+3,2 %), BLK (+2,5 %), LIN (+2,4 %), GILD (+1,1 %), ABBV (+0,4 %).
+- Structure technique : Toutes les lignes évoluent solidement au-dessus de leurs stops respectifs et bénéficient du mécanisme de trailing stop automatique mis en place par le système.
 
 3. Décision Stratégique :
-- STATU QUO : Le compte a atteint le plafond maximal de 10 positions. Aucune invalidation technique ne justifie de fermer ou d'alléger une ligne gagnante.
-- La part de liquidités (44,6 %) offre une protection idéale durant la phase de volatilité globale des indices.
+- STATU QUO ABSOLU : Le portefeuille est complet (10/10). Aucune invalidation technique ou dégradation fondamentale ne justifie la fermeture ou l'allègement d'une position gagnante.
+- Conformément aux règles de gestion de l'équipe ("Ne pas céder à la rotation forcée"), les positions saines et performantes sont conservées pour maximiser le rendement.
 
 4. À surveiller :
-- Suivi du stop suiveur automatique sur les lignes les plus performantes (PG, DUK, DIS, AAPL).
-- Rappel CRM du 02/12 à réévaluer à l'approche de l'échéance.
+- Suivi continu des stops suiveurs automatiques sur les lignes leaders (DIS, PG, DUK, AAPL).
+- Évolution globale du marché US en phase de rebond hebdomadaire.

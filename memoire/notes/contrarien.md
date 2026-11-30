@@ -1,8 +1,11 @@
-_Mis à jour : 2026-11-27 09:02 (Paris)_
+_Mis à jour : 2026-11-30 09:02 (Paris)_
 
-_Mis à jour : 2026-11-27 09:02 (Paris)_
+_Mis à jour : 2026-11-30 09:15 (Paris)_
 
-- Portefeuille actuellement au complet (10/10 positions). 
-- Proposition de arbitrage/vente soumise sur BLK (+0.2%) afin d'ouvrir la possibilité de redéployer vers des opportunités contrariennes à plus fort potentiel.
-- SHEL (Shell PLC) - PRIORITÉ 1 : Signal contrarien d'achat parfaitement validé. Stabilisation confirmée au-dessus du support de la SMA200 (88.89 $), cours à 94.13 $, RSI14 remonté à 30.0, PER très bas à 8.4x (médiane sectorielle 10.0x) et FCF robuste de 29 Md$. Ordre d'achat prêt à être soumis dès libération d'un slot (Stop 5.5% / Take Profit +12.5%).
-- EQNR (Equinor) - PRIORITÉ 2 : Deuxième opportunité sur l'énergie européenne (PER 7.8x, RSI 31.0).
+- Portefeuille à 10/10 positions.
+- Stratégie de réallocation en cours : 
+  - Proposition de vente de BLK pour réduire la concentration en Services Financiers (V, SPGI, BLK) et libérer de la place/cash.
+  - Proposition d'achat de SHEL (Priorité 1) pour ouvrir le secteur Énergie (actuellement à 0%). 
+- SHEL (Shell) - Analyse validée : Signal contrarien fort. Stabilisation > SMA200 (88.98$), PER 8.2x (médiane 10.1x), FCF 29Md$. Risque sectoriel (pétrole) mais fondamentaux intacts.
+- EQNR (Equinor) - En observation : Intéressant (PER 8.0x, FCF 32.4Md$) mais risque opérationnel plus élevé (dépassements de coûts, cyberattaques) par rapport à SHEL.
+- Prochain catalyseur à surveiller : CRM (02/12/2026).

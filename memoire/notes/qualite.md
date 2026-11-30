@@ -1,32 +1,31 @@
-_Mis à jour : 2026-11-27 09:02 (Paris)_
-
-_Mis à jour : 2026-11-27 09:02 (Paris)_
+_Mis à jour : 2026-11-30 09:02 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 27/11/2026 (Séance de Préparation - Bourse fermée)
+- Date : 30/11/2026 (Séance de Préparation - Bourse fermée)
 
 ## État des Positions en Portefeuille (10/10 - Capacité maximale atteinte) :
-1. **PG** (+7,76 %) - Consommation de base. Stop à 160,74 $. Excellente résistance défensive.
-2. **DIS** (+7,35 %) - Services de communication. Stop à 117,04 $. Rebond solide.
-3. **DUK** (+6,46 %) - Utilities. Stop à 123,92 $. Tendance haussière parfaite.
-4. **AAPL** (+3,46 %) - Technologie. Stop à 322,57 $. Force relative impressionnante dans un secteur Tech secoué (-12,1 % sur 1m pour QQQ).
-5. **SPGI** (+3,19 %) - Services financiers. Stop à 415,38 $. Structure haussière saine.
-6. **V** (+1,99 %) - Services financiers. Stop à 391,27 $. Base fondamentale ultra-solide.
-7. **ABBV** (+1,34 %) - Santé. Stop à 273,06 $. Consolidation haussière.
-8. **LIN** (+0,87 %) - Matériaux de base. Prix à 524,54 $ vs SMA50 (498 $) et SMA200 (497 $). Stop à 480,61 $. Momentum positif (+2,4 % sur 5j).
-9. **GILD** (+0,80 %) - Santé / Biotech. Prix à 176,69 $, au-dessus SMA20/50/200, RSI 66. Mouvement très puissant (+11,1 % sur 1m). Stop à 96,87 $.
-10. **BLK** (+0,20 %) - Services financiers. Prix à 1141,06 $ vs SMA50 (1125 $) et SMA200 (1063 $). Stop à 1085,52 $. Tendance longue intacte.
+1. **DIS** (+8,86 %) - Services de communication. Stop suiveur actif. Excellente dynamique.
+2. **PG** (+7,51 %) - Consommation de base. Stop suiveur actif. Solide pilier défensif.
+3. **DUK** (+6,51 %) - Utilities. Stop suiveur actif. Tendance haussière parfaite.
+4. **AAPL** (+4,49 %) - Technologie. Force relative remarquable dans un secteur Tech sous pression.
+5. **V** (+3,32 %) - Services financiers. Structure haussière intacte, marges exceptionnelles.
+6. **SPGI** (+3,24 %) - Services financiers. Tendance haussière saine.
+7. **BLK** (+2,52 %) - Services financiers. Support SMA50/200 préservé.
+8. **LIN** (+2,40 %) - Matériaux de base. Momentum haussier maintenu.
+9. **GILD** (+1,10 %) - Santé / Biotech. Tendance très puissante.
+10. **ABBV** (+0,41 %) - Santé. Consolidation haussière.
 
 ## Diagnostic du Marché & Portefeuille :
-- Surperformance nette du portefeuille face aux indices en correction (SPY -6,9 % sur 1m, QQQ -12,1 % sur 1m).
-- 100 % des 10 positions sont positives et au-dessus de leurs supports majeurs (SMA50/SMA200).
-- Aucune dégradation fondamentale ou technique à signaler.
+- Performance remarquable du portefeuille : 100 % des 10 lignes sont en plus-value latente.
+- Le marché entame un rebond court terme (SPY +1,7 % sur 5j, QQQ +0,9 % sur 5j) tout en restant en correction sur 1 mois (-5,7 %).
+- La règle des 10 mois de Faber est haussière (+4,2 % au-dessus de la moyenne 10m).
+- Aucune dégradation fondamentale ou technique sur nos titres.
 
 ## Décisions & Recommandations :
-- **Conserver 100 % des positions actuelles** : Aucune raison de couper des lignes gagnantes qui surforment le marché.
-- **Aucun ordre de vente** : Les thèses sont totalement valides.
-- **Aucun ordre d'achat** : Capacité maximale atteinte (10/10 positions).
+- **Conserver 100 % des positions actuelles** : Toutes les thèses sont valides et solides.
+- **Aucun ordre de vente** : En accord avec la leçon de l'équipe, vendre des positions gagnantes et techniquement saines uniquement pour tourner le portefeuille détruirait la performance.
+- **Aucun ordre d'achat** : Capacité maximale atteinte (10/10 positions) et préservation du cash (44,4 %).
 
 ## Surveillance & Rappels :
-- Suivi de la publication des résultats de CRM le 02/12/2026.
-- Les stops suiveurs automatiques gèreront la protection du capital sur les lignes en gain (+5 % / +10 %).
+- Suivi de la publication des résultats de CRM le 02/12/2026 (hors portefeuille actuellement).
+- Les stops suiveurs automatiques gèrent la protection des plus-values.
