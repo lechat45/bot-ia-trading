@@ -1,35 +1,30 @@
-_Mis à jour : 2026-11-30 09:02 (Paris)_
+_Mis à jour : 2026-11-30 19:01 (Paris)_
 
-# JOURNAL DE BORD DU GÉRANT - SÉANCE DE PRÉPARATION (30/11/2026 09:02 Paris)
-_Mis à jour : 2026-11-30 09:02 (Paris) / 03:02 (NY)_
+# JOURNAL DE BORD DU GÉRANT - SÉANCE DE SUIVI (30/11/2026 13:01 NY / 19:01 Paris)
 
 ## 1. Contexte de Marché & Régime Macro
-- **Tendance de fond (Règle Faber 10 mois)** : HAUSSIÈRE (SPY fin octobre 755,72 $ vs SMA10M 725,41 $, +4,2 %). Tailles normales autorisées.
-- **Dynamique récente** : Marché globalement stable, rebond des secteurs Matériaux (XLB) et Communication (XLC).
-- **Largeur du marché** : 49 % des 163 grandes valeurs au-dessus de leur SMA50, 59 % au-dessus de leur SMA200.
+- **Tendance de fond (Règle Faber 10 mois)** : HAUSSIÈRE (SPY 755,72 $ vs SMA10M 725,41 $, +4,2 %). Tailles normales autorisées.
+- **Dynamique du jour** : Marché globalement haussier (Nasdaq +1,5%, S&P +0,7%), reprise de l'élan technologique.
 
-## 2. État du Portefeuille & Allocations (10/10 positions)
-- **Valeur totale du compte** : 97 623,64 $ | **Cash disponible** : 43 376,88 $ (~44,4 % du compte).
-- **Nombre de lignes** : 10 / 10 (Capacité maximale atteinte).
-- **Performance globale** : 10/10 positions sont en PLUS-VALUE (+0,41 % à +8,86 %).
+## 2. État du Portefeuille & Allocations (9/10 positions)
+- **Valeur totale du compte** : ~97 408 $ | **Cash disponible** : 46 898,13 $ (~48,1 % du compte).
+- **Nombre de lignes** : 9 / 10 (Suite à la vente réussie de BLK à l'ouverture pour +105,42 $ / +100% position liquidée).
+- **Performance globale** : Portefeuille sain, toutes les positions restantes sont en plus-value (sauf ABBV à -0,34 %, parfaitement protégée par son stop).
 
-## 3. État Détaillé des 10 Positions Actives
-1. **DIS** (Communication) : +8,86 % | Stop Breakeven 117,04 $ | TP 130,36 $
-2. **PG** (Consommation de Base) : +7,51 % | Stop Breakeven 160,74 $ | TP 177,44 $
-3. **DUK** (Utilities) : +6,51 % | Stop Breakeven 123,92 $ | TP 138,69 $
-4. **AAPL** (Technologie) : +4,49 % | Stop 322,57 $ (-10,1 %) | TP 384,34 $
-5. **V** (Fin. Services) : +3,32 % | Stop 391,27 $ (-9,0 %) | TP 466,20 $
-6. **SPGI** (Fin. Services) : +3,24 % | Stop 415,38 $ (-9,9 %) | TP 509,11 $
-7. **BLK** (Fin. Services) : +2,52 % | Stop 942,50 $ (-9,4 %) | TP 1155,00 $ → **Ordre de vente totale (100%) planifié** pour la séance d'ouverture.
-8. **LIN** (Matériaux) : +2,40 % | Stop 480,61 $ (-9,7 %) | TP 597,52 $
-9. **GILD** (Santé) : +1,10 % | Stop 160,94 $ (-9,2 %) | TP 202,93 $
-10. **ABBV** (Santé) : +0,41 % | Stop 273,06 $ (-6,4 %) | TP 325,34 $
+## 3. État Détaillé des 9 Positions Actives
+1. **DIS** (Communication) : +9,07 % | Stop Breakeven 117,04 $ | TP 130,36 $
+2. **PG** (Consommation de Base) : +7,58 % | Stop Breakeven 160,74 $ | TP 177,44 $
+3. **DUK** (Utilities) : +5,36 % | Stop Breakeven 123,92 $ | TP 138,69 $
+4. **AAPL** (Technologie) : +3,32 % | Stop 322,57 $ | TP 384,34 $
+5. **SPGI** (Fin. Services) : +3,28 % | Stop 415,38 $ | TP 509,11 $
+6. **V** (Fin. Services) : +2,87 % | Stop 391,27 $ | TP 466,20 $
+7. **LIN** (Matériaux) : +2,26 % | Stop 480,61 $ | TP 597,52 $
+8. **GILD** (Santé) : -0,02 % (quasi stable) | Stop 160,94 $ | TP 202,93 $
+9. **ABBV** (Santé) : -0,34 % | Stop 273,06 $ | TP 325,34 $
 
-## 4. Arbitrages & Décisions de la Séance de Préparation
-- **Proposition retenue** : `contrarien-1` (Vente de 100 % de BLK).
-  - *Justification* : Réduction de la surconcentration sectorielle (Services Financiers) et libération d'un emplacement (slot 10/10) pour permettre l'introduction future d'une diversification sectorielle (ex. Énergie). La position BLK est saine et en gain (+2,52 %), ce qui rend la vente fluide et sans pénalité.
-- **Ordres planifiés** : Vente de 100 % de BLK à l'ouverture.
+## 4. Événements & Suivi des Prochaines Échéances
+- **CRM (Salesforce)** : Résultats prévus le **02/12/2026** (dans 2 jours). L'analyse montre un titre proche de sa SMA200 (197.35 $ vs cours de 196.76 $), RSI à 36 (proche de la zone de survente). Étant donné les règles de prudence (pas d'achat de titre publiant dans les 2 jours), aucune action n'est entreprise avant les résultats, mais le dossier est surveillé de près pour une éventuelle opportunité de rebond post-résultats si la publication confirme la solidité fondamentale (marge nette 22%, ROE 19.4%).
 
-## 5. Calendrier & Prochaines Échéances
-- **02/12/2026** : Résultats CRM (suivi de portefeuille / secteur Tech).
-- **Prochains résultats sur actions détenues** : Aucun dans les 7 prochains jours.
+## 5. Décisions de la Séance
+- **Gestion des positions** : Aucune intervention d'urgence requise. Les stops suiveurs automatiques et les niveaux de breakeven protègent efficacement le capital.
+- **Liquidités** : Portées à 48,1 % suite à la vente de BLK, offrant un matelas de sécurité très confortable pour traverser les turbulences de fin de mois.
