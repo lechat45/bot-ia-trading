@@ -1,30 +1,23 @@
-_Mis à jour : 2026-11-30 19:01 (Paris)_
+_Mis à jour : 2026-12-01 09:02 (Paris)_
 
-# JOURNAL DE BORD DU GÉRANT - SÉANCE DE SUIVI (30/11/2026 13:01 NY / 19:01 Paris)
+# JOURNAL DE BORD DU GÉRANT - SÉANCE DE PRÉPARATION (01/12/2026 09:02 Paris / 03:02 NY)
 
 ## 1. Contexte de Marché & Régime Macro
-- **Tendance de fond (Règle Faber 10 mois)** : HAUSSIÈRE (SPY 755,72 $ vs SMA10M 725,41 $, +4,2 %). Tailles normales autorisées.
-- **Dynamique du jour** : Marché globalement haussier (Nasdaq +1,5%, S&P +0,7%), reprise de l'élan technologique.
+- **Tendance de fond (Règle Faber 10 mois)** : HAUSSIÈRE (S&P 500 clôture fin nov à 732,13 $ vs SMA10M 729,99 $, +0,3 %). Tailles normales autorisées.
+- **Dynamique du secteur** : Marché globalement stable, rotation sectorielle active (Communication, Techno et Matériaux en tête, Énergie en repli récent).
 
-## 2. État du Portefeuille & Allocations (9/10 positions)
-- **Valeur totale du compte** : ~97 408 $ | **Cash disponible** : 46 898,13 $ (~48,1 % du compte).
-- **Nombre de lignes** : 9 / 10 (Suite à la vente réussie de BLK à l'ouverture pour +105,42 $ / +100% position liquidée).
-- **Performance globale** : Portefeuille sain, toutes les positions restantes sont en plus-value (sauf ABBV à -0,34 %, parfaitement protégée par son stop).
+## 2. État du Portefeuille & Allocations (9 positions actives + 1 ordre planifié)
+- **Valeur totale du compte** : ~97 439 $ | **Cash disponible** : ~46 898 $ (~48,1 % du compte).
+- **Nombre de lignes** : 9 lignes actives (PG, DUK, ABBV, DIS, AAPL, LIN, V, SPGI, GILD).
+- **Performance globale** : Portefeuille sain, toutes les positions sont globalement stables ou en gain, protégées par des stops stricts et des stops suiveurs automatiques.
 
-## 3. État Détaillé des 9 Positions Actives
-1. **DIS** (Communication) : +9,07 % | Stop Breakeven 117,04 $ | TP 130,36 $
-2. **PG** (Consommation de Base) : +7,58 % | Stop Breakeven 160,74 $ | TP 177,44 $
-3. **DUK** (Utilities) : +5,36 % | Stop Breakeven 123,92 $ | TP 138,69 $
-4. **AAPL** (Technologie) : +3,32 % | Stop 322,57 $ | TP 384,34 $
-5. **SPGI** (Fin. Services) : +3,28 % | Stop 415,38 $ | TP 509,11 $
-6. **V** (Fin. Services) : +2,87 % | Stop 391,27 $ | TP 466,20 $
-7. **LIN** (Matériaux) : +2,26 % | Stop 480,61 $ | TP 597,52 $
-8. **GILD** (Santé) : -0,02 % (quasi stable) | Stop 160,94 $ | TP 202,93 $
-9. **ABBV** (Santé) : -0,34 % | Stop 273,06 $ | TP 325,34 $
+## 3. Décisions de la Séance & Nouvel Ordre Planifié
+- **Maintien des positions existantes** : Aucune vente d'urgence ni rotation forcée. Les thèses sont solides et le cash élevé permet de saisir les opportunités de diversification.
+- **Nouvel Achat Planifié** : 
+  - **SHEL (Shell PLC)** : Retenue sur la proposition `contrarien-1` avec ajustement critique de la taille.
+  - **Montant** : ~7 000 $ (~7,2 % du portefeuille), validant l'avis du critique pour ouvrir le secteur Énergie (0% actuellement) à bon compte.
+  - **Paramètres** : Stop loss à 4,2 % (sous le support technique et proche de la SMA200 à 89,08 $), Take Profit à +12 %, source `contrarien-1`.
 
-## 4. Événements & Suivi des Prochaines Échéances
-- **CRM (Salesforce)** : Résultats prévus le **02/12/2026** (dans 2 jours). L'analyse montre un titre proche de sa SMA200 (197.35 $ vs cours de 196.76 $), RSI à 36 (proche de la zone de survente). Étant donné les règles de prudence (pas d'achat de titre publiant dans les 2 jours), aucune action n'est entreprise avant les résultats, mais le dossier est surveillé de près pour une éventuelle opportunité de rebond post-résultats si la publication confirme la solidité fondamentale (marge nette 22%, ROE 19.4%).
-
-## 5. Décisions de la Séance
-- **Gestion des positions** : Aucune intervention d'urgence requise. Les stops suiveurs automatiques et les niveaux de breakeven protègent efficacement le capital.
-- **Liquidités** : Portées à 48,1 % suite à la vente de BLK, offrant un matelas de sécurité très confortable pour traverser les turbulences de fin de mois.
+## 4. Prochaines Échéances & Surveillance
+- **CRM (Salesforce)** : Résultats le 02/12/2026 (dans 2 jours). Dossier surveillé pour un éventuel rebond post-résultats si la publication confirme la solidité fondamentale.
+- **Rappels actifs** : Aucun signal immédiat sur les positions en portefeuille.

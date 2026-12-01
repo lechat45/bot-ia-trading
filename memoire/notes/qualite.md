@@ -1,31 +1,29 @@
-_Mis à jour : 2026-11-30 09:02 (Paris)_
+_Mis à jour : 2026-12-01 09:02 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 30/11/2026 (Séance de Préparation - Bourse fermée)
+- Date : 01/12/2026 (Séance de Préparation - Bourse fermée)
 
-## État des Positions en Portefeuille (10/10 - Capacité maximale atteinte) :
-1. **DIS** (+8,86 %) - Services de communication. Stop suiveur actif. Excellente dynamique.
-2. **PG** (+7,51 %) - Consommation de base. Stop suiveur actif. Solide pilier défensif.
-3. **DUK** (+6,51 %) - Utilities. Stop suiveur actif. Tendance haussière parfaite.
-4. **AAPL** (+4,49 %) - Technologie. Force relative remarquable dans un secteur Tech sous pression.
-5. **V** (+3,32 %) - Services financiers. Structure haussière intacte, marges exceptionnelles.
-6. **SPGI** (+3,24 %) - Services financiers. Tendance haussière saine.
-7. **BLK** (+2,52 %) - Services financiers. Support SMA50/200 préservé.
-8. **LIN** (+2,40 %) - Matériaux de base. Momentum haussier maintenu.
-9. **GILD** (+1,10 %) - Santé / Biotech. Tendance très puissante.
-10. **ABBV** (+0,41 %) - Santé. Consolidation haussière.
+## État des Positions en Portefeuille (9/10 positions actives) :
+1. **DIS** (+9,87 %) - Services de communication. Momentum haussier fort. Stop suiveur actif.
+2. **PG** (+7,60 %) - Consommation de base. Ancre défensive très solide. Stop au prix d'achat.
+3. **DUK** (+5,62 %) - Services publics. Tendance haussière fluide. Stop au prix d'achat.
+4. **SPGI** (+3,50 %) - Services financiers. Structure haussière intacte.
+5. **V** (+3,05 %) - Services financiers. Marges d'exception, dynamique saine.
+6. **AAPL** (+2,71 %) - Technologie. Force relative solide.
+7. **LIN** (+1,98 %) - Matériaux de base. Momentum haussier préservé.
+8. **ABBV** (+0,10 %) - Santé. Consolidation saine au-dessus des supports.
+9. **GILD** (-0,10 %) - Santé. Tendance haussière moyen terme préservée.
 
 ## Diagnostic du Marché & Portefeuille :
-- Performance remarquable du portefeuille : 100 % des 10 lignes sont en plus-value latente.
-- Le marché entame un rebond court terme (SPY +1,7 % sur 5j, QQQ +0,9 % sur 5j) tout en restant en correction sur 1 mois (-5,7 %).
-- La règle des 10 mois de Faber est haussière (+4,2 % au-dessus de la moyenne 10m).
-- Aucune dégradation fondamentale ou technique sur nos titres.
+- Performance globale robuste : les 9 lignes du portefeuille sont saines et aucune thèse d'investissement n'est affaiblie ou invalide.
+- S&P 500 (SPY) rebondit à court terme (+6,1 % sur 5j) tout en restant en baisse sur 1 mois (-4,7 %). Règle des 10 mois de Faber haussière (+0,3 % au-dessus de la moyenne 10m).
+- Liquidités en compte : 46 898 $ (48,1 %). Conservation d'un matelas de sécurité en période d'incertitude macro et d'arbitrage.
 
 ## Décisions & Recommandations :
-- **Conserver 100 % des positions actuelles** : Toutes les thèses sont valides et solides.
-- **Aucun ordre de vente** : En accord avec la leçon de l'équipe, vendre des positions gagnantes et techniquement saines uniquement pour tourner le portefeuille détruirait la performance.
-- **Aucun ordre d'achat** : Capacité maximale atteinte (10/10 positions) et préservation du cash (44,4 %).
+- **Conserver 100 % des positions actuelles** : Aucune dégradation fondamentale ni technique.
+- **Aucun ordre de vente** : Ne pas couper les gagnants ni procéder à une rotation prématurée.
+- **Aucun ordre d'achat proposé cette séance** : Bien qu'un emplacement soit disponible (9/10), les candidats analysés (ex. KO) ne présentent pas simultanément l'ensemble de nos critères Qualité exigeants (croissance CA < 8 %). Prudence et sélectivité prévalent.
 
 ## Surveillance & Rappels :
-- Suivi de la publication des résultats de CRM le 02/12/2026 (hors portefeuille actuellement).
-- Les stops suiveurs automatiques gèrent la protection des plus-values.
+- **CRM** : Publication des résultats le 02/12/2026 (action non détenue, surveillance).
+- Les stops suiveurs automatiques gèrent la protection des plus-values sur les positions existantes.
