@@ -1,11 +1,13 @@
-_Mis à jour : 2026-12-01 19:01 (Paris)_
+_Mis à jour : 2026-12-02 09:02 (Paris)_
 
-- Notes de Critique - 2026-12-01 (Suivi) :
-  1. qualite-1 (Achat de VRTX - 9 actions / ~4 704 $) : Avis OK donné.
-     - Vérifications faites : Prix 522.73 $, ATR14 18.52 $ (3.5%), SMA200 486.94 $, RSI 41. Prochains résultats le 2027-02-11 (72 jours).
-     - Points forts : Excellente qualité (marge opérationnelle 37.8%, ROE 20.8%, FCF 2.3 Md$), repli sain de 7.3% sur plus haut, au-dessus de la SMA200.
-     - Remarque : Bien que le secteur Santé soit déjà représenté, VRTX apporte un profil biotech différencié avec des fondamentaux très solides. Stop à 7% (conforme au niveau technique de l'ATR et des supports) et ratio risque/rendement respecté.
+_Mis à jour : 2026-12-02 09:05 (Paris)_
+
+- Notes de Critique - 2026-12-02 (Préparation) :
+  1. qualite-1 (Achat de VRTX - 9 actions / ~4 675.50 $) : Avis OK donné (confirmé).
+     - Vérifications faites : Prix 519.50 $, ATR14 18.52 $, SMA200 486.92 $, RSI 39.0. Prochains résultats le 2027-02-11 (71 jours).
+     - Points forts : Excellents fondamentaux Qualité (marge opérationnelle 37.8%, ROE 20.8%, FCF 2.3 Md$), repli de 7.1% sain dans une tendance haussière de fond.
+     - Remarque : Titre déjà détenu en portefeuille suite à la séance d'hier, position complète et conforme aux règles de gestion des risques.
 
 - Portefeuille actuel :
-  - Liquidités : 46,9k$ stables.
-  - Suivi des positions en cours et des stops suiveurs automatiques.
+  - 10 positions ouvertes (limite max atteinte) : PG, DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX.
+  - Liquidités : ~37,0k$.
