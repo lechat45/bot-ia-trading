@@ -1,17 +1,13 @@
-_Mis à jour : 2026-12-04 09:02 (Paris)_
-
-_Mis à jour : 2026-12-04 09:02 (Paris)_
+_Mis à jour : 2026-12-04 19:01 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 04/12/2026 (Séance de Préparation - Bourse fermée)
+- Date : 04/12/2026 (Séance de Suivi - Bourse ouverte)
 
-## État du Portefeuille & Décisions :
-- **Saturation des emplacements (10/10 positions)** : Le portefeuille détient actuellement 10 positions (PG, DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX).
-- **Analyse des positions** :
-  - Les titres défensifs et leaders (PG +8.95%, DUK +6.00%, V +3.39%, SPGI +3.20%, LIN +1.55%, VRTX +1.80%, AAPL +1.04%) maintiennent leur tendance haussière avec des stops ajustés/suiveurs protégeant le capital.
-  - Les positions en léger retard (ABBV -1.72%, GILD -2.01%, SHEL -0.30%) sont conservées dans leurs bornes de risque avec des thèses de qualité intactes et des stops techniques bien calibrés.
-- **Décision stratégique** : Abstention de toute nouvelle proposition d'achat lors de cette session. Aucune thèse existante n'est invalidée pour justifier un arbitrage forcé. Le portefeuille bénéficie déjà d'un niveau élevé de qualité fondamentale et d'un solde de liquidités confortable (~37k$).
+## Diagnostic des positions du portefeuille (9/10 positions) :
+- **Excellente résilience globale** : Malgré la baisse du marché (S&P 500 -1.4%, Nasdaq -2.5%), l'ensemble de nos positions de Qualité montre une nette force relative (SPGI +2.3%, DUK +0.6%, VRTX +1.6%, GILD +1.5%, ABBV +1.1%, V +0.3%, SHEL +0.2%, LIN +0.1%, AAPL 0.0%).
+- **Protections actives** : Les stops suiveurs automatiques au prix d'achat sont déjà actifs sur DUK (+6.7%), SPGI (+5.6%) et V (+3.7%), annulant le risque sur ces positions.
+- **Thèses intactes** : Aucune dégradation fondamentale ou invalidation technique sur nos 9 positions (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX).
 
-## Liste de Surveillance Qualité (pour futurs arbitrages) :
-- **WMT (Walmart)** : RSI 50, repli de -5.9% par rapport aux plus hauts, excellente santé financière.
-- **KO (Coca-Cola)** : RSI 42, repli de -4.3%, fondamental de très haute qualité.
+## Décision de la séance :
+- **Statut-quo / Conservation stricte** : Aucune position ne justifie une coupe prématurée ou une revente. Les liquidités (~45.2k$, soit ~46% du portefeuille) apportent la protection idéale dans la volatilité actuelle du marché tech/IA.
+- **Liste de surveillance Qualité** : KO, WMT, PG à surveiller lors de la prochaine session de préparation si un repli sur SMA50 offre un point d'entrée idéal.

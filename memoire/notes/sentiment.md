@@ -1,9 +1,9 @@
-_Mis à jour : 2026-12-04 09:02 (Paris)_
+_Mis à jour : 2026-12-04 19:01 (Paris)_
 
-_Mis à jour : 2026-12-04 09:02 (Paris)_
+_Mis à jour : 2026-12-04 19:05 (Paris) - Séance de Suivi_
 
-- Portefeuille complet à 10/10 positions.
-- Santé technique du portefeuille : Toutes les positions (PG, DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX) conservent leur structure haussière intacte (au-dessus des SMA50 ou SMA200). Aucune thèse n'est invalidée.
-- Conformément aux leçons de l'équipe ("Ne pas céder à la rotation forcée"), aucune vente arbitraire n'est effectuée pour libérer un emplacement.
-- SPOT (Spotify) demeure la cible prioritaire n°1 en « élan de fond » (cours proche des plus hauts à 629,95 $, alignement SMA20 > SMA50 > SMA200, RSI 63, forte dynamique du secteur XLC) dès qu'une position sera clôturée naturellement.
-- Abstention motivée pour cette séance de préparation.
+- **État du portefeuille (10/10 positions)** : Excellente tenue relative malgré le décrochage global du marché (SPY -1,4 %, QQQ -2,5 % tiré vers le bas par les semi-conducteurs/AI).
+- **Santé des positions** : Toutes les positions en portefeuille (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX, PG) maintiennent leur structure haussière au-dessus de leurs supports majeurs (SMA50/SMA200). Aucune invalidation technique ou fondamentale décelée.
+- **Gestion du risque** : Les mécanismes automatiques de stop suiveur ont bien remonté les stops (notamment DUK, V, SPGI) au-dessus du prix d'entrée, sécurisant le capital.
+- **Décision tactique** : Statu quo (0 proposition de vente, 0 proposition d'achat). Les leçons de l'équipe sont scrupuleusement appliquées : ne pas céder à la rotation forcée ou couper une position saine uniquement pour créer un emplacement disponible.
+- **Watchlist prioritaire** : SPOT (Spotify) reste surveillée en élan de fond si un emplacement se libère naturellement à l'avenir.

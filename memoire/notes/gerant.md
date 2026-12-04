@@ -1,38 +1,41 @@
-_Mis à jour : 2026-12-04 09:02 (Paris)_
+_Mis à jour : 2026-12-04 19:01 (Paris)_
 
-_Mis à jour : 2026-12-04 09:02 (Paris) / 03:02 (NY)_
+_Mis à jour : 2026-12-04 19:05 (Paris) / 13:05 (NY) - Séance de Suivi_
 
-# JOURNAL DE BORD DU GÉRANT - SÉANCE DE PRÉPARATION (04/12/2026 09:02 Paris / 03:02 NY)
+# JOURNAL DE BORD DU GÉRANT - SÉANCE DE SUIVI (04/12/2026)
 
 ## 1. Contexte de Marché & Régime Macro
-- **Tendance de fond (Règle Faber 10 mois)** : HAUSSIÈRE (S&P 500 clôture fin nov à 732,13 $ vs SMA10M 729,99 $, +0,3 %). Tailles de position normales.
-- **État du marché (Préparation / Clôture précédente)** :
-  - SPY +0,0 % (5j +3,1 %), QQQ -0,0 % (5j +6,0 %), IWM +0,0 % (5j +2,9 %), DIA +0,0 % (5j +2,1 %).
-  - Secteurs leaders 5j : Technologie (+7,2 %), Industrie (+5,8 %), Énergie (+3,2 %).
-  - Secteurs en retrait 5j : Consommation de base (-0,7 %), Santé (-0,6 %).
-  - Largeur : 58 % au-dessus de SMA200, 46 % au-dessus de SMA50.
+- **Tendance de fond (Règle Faber 10 mois)** : HAUSSIÈRE (S&P 500 fin nov à 732,13 $ vs SMA10M 729,99 $, +0,3 %). Tailles de position normales.
+- **Atmosphère du marché (Séance du 04/12)** :
+  - Marché sous pression générale menée par la Tech/IA (SPY -1,4 %, QQQ -2,5 %, IWM 0,0 %, DIA -0,4 %) suite aux inquiétudes sur Nvidia.
+  - Résistance exceptionnelle du portefeuille Qualité (défensifs et financières en hausse relative : SPGI +2,3 %, VRTX +1,6 %, GILD +1,5 %, ABBV +1,1 %, DUK +0,6 %, V +0,3 %, LMT +0,6 %).
 
-## 2. État du Portefeuille & Allocations (10/10 positions actives)
-- **Valeur du compte** : 97 480,97 $ | **Cash disponible** : 37 042,01 $ (~38,0 % du compte).
-- **P&L non réalisé** : -2 519,03 $ (-2,52 % du capital initial 100k$).
-- **Positions actives (10/10 - Plafond atteint)** :
-  1. **PG** (Consommation de base) : +8,95 % | Stop à 160,74 $ (PRU). TP 177,44 $. (Gain solide, protégé au PRU).
-  2. **DUK** (Utilities) : +6,00 % | Stop à 123,92 $ (PRU). TP 138.69 $. (Tendance haussière intacte).
-  3. **ABBV** (Santé) : -1,72 % | Stop à 273,06 $. TP 325.34 $. (Rebond potentiel en cours).
-  4. **AAPL** (Technologie) : +1,04 % | Stop à 322,57 $. TP 384.34 $. (Leader tech, au-dessus SMA50/200).
-  5. **LIN** (Matériaux de base) : +1,55 % | Stop à 480,61 $. TP 597.52 $. (Position saine).
-  6. **V** (Services financiers) : +3,39 % | Stop à 416,21 $ (PRU). TP 466.20 $. (Protégé au PRU).
-  7. **SPGI** (Services financiers) : +3,20 % | Stop à 446,59 $ (PRU). TP 511.41 $. (Protégé au PRU).
-  8. **GILD** (Santé) : -2,01 % | Stop à 160,94 $. TP 201.61 $. (Repli sous contrôle).
-  9. **SHEL** (Énergie) : -0,30 % | Stop à 68,96 $. TP 82.75 $. (Secteur en rebond).
-  10. **VRTX** (Santé) : +1,80 % | Stop à 435,00 $. TP 522.00 $. (Tendance positive).
+## 2. Événements de la Séance & Transactions
+- **PG (Procter & Gamble)** : **Vente automatique sur Take-Profit (TP) à 177.71 $** (+780.62 $ de plus-value réalisée). Objectif atteint avec succès.
+- **LMT (Lockheed Martin)** : **Achat exécuté de 9 actions à 623.48 $** (Source: equilibre-1).
+  - Montant : 5 611,32 $ (~5.7 % du compte). Stop Loss : 585.54 $ (-6.0 %). Take Profit : 697.67 $ (+12.0 %).
+  - Rationale : Entrée stratégique sur le secteur Industriels (0 % -> 5.7 %), secteur le plus fort sur 5j (+3.4 %). Titre solide (PER 18.7x attendu, ROE 80 %, FCF 5.6 Md$), tendance haussière claire au-dessus des SMA20/50/200.
 
-## 3. Décisions & Stratégie du Gérant (Séance de Préparation)
-- **Aucun ordre planifié ce matin** : Le portefeuille est à sa capacité maximale (10/10 positions).
-- **Refus de toute rotation forcée** : Toutes les thèses d'investissement (PG, DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX) demeurent fondamentales et techniquement intactes. Conformément aux règles d'or de l'équipe, il est strictement interdit de liquider une position gagnante et saine sans dégradation de thèse dans le seul but d'en acheter une nouvelle.
-- **Unanimité de l'équipe** : Les 4 analystes (Qualité, Équilibre, Sentiment, Contrarien) concluent unanimement au maintien de la totalité du portefeuille 10/10.
-- **Protection du capital** : 4 positions sur 10 (PG, DUK, V, SPGI) sont désormais totalement immunisées contre tout risque de perte grâce à la remontée de leurs stops au prix d'achat.
+## 3. État du Portefeuille & Allocations (10/10 positions actives)
+- **Valeur du compte** : 97 975,11 $ | **Cash disponible** : 39 605,35 $ (~40.4 % du compte).
+- **Positions actives (10/10 - Plafond de diversification atteint)** :
+  1. **DUK** (Utilities - 7.4 %) : +6.65 % | Stop à 123.92 $ (PRU). TP 138.69 $. (Protégé au PRU).
+  2. **SPGI** (Finances - 5.7 %) : +5.13 % | Stop à 446.59 $ (PRU). TP 511.41 $. (Protégé au PRU).
+  3. **V** (Finances - 4.8 %) : +3.52 % | Stop à 416.21 $ (PRU). TP 466.20 $. (Protégé au PRU).
+  4. **VRTX** (Santé - 5.5 %) : +3.40 % | Stop à 435.00 $. TP 522.00 $.
+  5. **LIN** (Matériaux - 6.5 %) : +1.76 % | Stop à 480.61 $. TP 597.52 $.
+  6. **AAPL** (Tech - 7.1 %) : +0.92 % | Stop à 322.57 $. TP 384.34 $.
+  7. **LMT** (Industriels - 5.7 %) : +0.00 % | Stop à 585.54 $. TP 697.67 $. (Nouvelle ligne).
+  8. **SHEL** (Énergie - 7.1 %) : -0.07 % | Stop à 93.91 $. TP 109.70 $.
+  9. **GILD** (Santé - 3.4 %) : -0.62 % | Stop à 160.94 $. TP 202.93 $.
+  10. **ABBV** (Santé - 3.5 %) : -0.85 % | Stop à 273.06 $. TP 325.34 $.
 
-## 4. Surveillance & Calendrier
-- **Aucun résultat d'entreprise** n'est prévu sur les 10 valeurs détenues au cours des 14 prochains jours.
-- **Session de Suivi cet après-midi** : Surveiller le comportement des cours à l'ouverture de Wall Street, notamment le test potentiel du Take-Profit sur PG (cours à 175,13 $ pour TP à 177,44 $) et l'évolution des positions Santé (ABBV, GILD, VRTX).
+## 4. Bilan & Stratégie
+- **Excellente résilience globale** face à la baisse du marché grâce aux valeurs défensives et financières.
+- **Diversification renforcée** sur 7 secteurs (Utilities, Finances, Santé, Matériaux, Tech, Industriels, Énergie). Aucun secteur ne dépasse les plafonds autorisés (Santé ~12.4 % total).
+- **Gestion des risques stricte** : 3 positions (DUK, SPGI, V) totalement sécurisées au PRU.
+- **Portefeuille complet (10/10)** : Aucune nouvelle acquisition sans invalidation ou sortie sur Take-Profit.
+
+## 5. Surveillance Prochaine Session
+- Prochains résultats sur le portefeuille : Aucun au cours des 14 prochains jours (prochains résultats sur LMT et DUK fin janvier 2027).
+- Suivi du comportement de LMT et de la tenue de la Tech (AAPL) face aux turbulences sectorielles.
