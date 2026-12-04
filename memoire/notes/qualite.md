@@ -1,16 +1,17 @@
-_Mis à jour : 2026-12-03 09:02 (Paris)_
+_Mis à jour : 2026-12-04 09:02 (Paris)_
+
+_Mis à jour : 2026-12-04 09:02 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 03/12/2026 (Séance de Préparation - Bourse fermée)
+- Date : 04/12/2026 (Séance de Préparation - Bourse fermée)
 
-## État des Positions en Portefeuille :
-- Les positions existantes (PG, DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX) affichent une bonne résilience globale. Aucune invalidation fondamentale ou technique majeure. Le matelas de liquidités est d'environ 37k$.
+## État du Portefeuille & Décisions :
+- **Saturation des emplacements (10/10 positions)** : Le portefeuille détient actuellement 10 positions (PG, DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX).
+- **Analyse des positions** :
+  - Les titres défensifs et leaders (PG +8.95%, DUK +6.00%, V +3.39%, SPGI +3.20%, LIN +1.55%, VRTX +1.80%, AAPL +1.04%) maintiennent leur tendance haussière avec des stops ajustés/suiveurs protégeant le capital.
+  - Les positions en léger retard (ABBV -1.72%, GILD -2.01%, SHEL -0.30%) sont conservées dans leurs bornes de risque avec des thèses de qualité intactes et des stops techniques bien calibrés.
+- **Décision stratégique** : Abstention de toute nouvelle proposition d'achat lors de cette session. Aucune thèse existante n'est invalidée pour justifier un arbitrage forcé. Le portefeuille bénéficie déjà d'un niveau élevé de qualité fondamentale et d'un solde de liquidités confortable (~37k$).
 
-## Idée & Proposition Qualité :
-- **VRTX (Vertex Pharmaceuticals)** : Proposé à l'achat pour un montant de 5 000 $ (confiance Élevée).
-  - **Fondamentaux** : Marge opérationnelle de 37,8 %, ROE de 20,8 %, dette/fonds propres de 31 %, FCF de 2,3 Md$.
-  - **Technique** : Repli sain de -4,3 % par rapport au plus haut sur 52 semaines, RSI à 48, cours solidement ancré au-dessus de la SMA200 (487,24 $) et SMA50 (526,41 $).
-  - **Paramètres** : Stop loss à 7 % (~2 ATR), objectif de +15 % (ratio gain/risque > 2.1). Résultats lointains (11/02/2027, 70 jours).
-
-## Surveillance :
-- Suivi de la tenue des supports et des moyennes mobiles sur l'ensemble de nos valeurs de qualité.
+## Liste de Surveillance Qualité (pour futurs arbitrages) :
+- **WMT (Walmart)** : RSI 50, repli de -5.9% par rapport aux plus hauts, excellente santé financière.
+- **KO (Coca-Cola)** : RSI 42, repli de -4.3%, fondamental de très haute qualité.
