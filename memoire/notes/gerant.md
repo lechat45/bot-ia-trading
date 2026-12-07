@@ -1,41 +1,39 @@
-_Mis à jour : 2026-12-04 19:01 (Paris)_
+_Mis à jour : 2026-12-07 09:02 (Paris)_
 
-_Mis à jour : 2026-12-04 19:05 (Paris) / 13:05 (NY) - Séance de Suivi_
+_Mis à jour : 2026-12-07 09:10 (Paris) / 03:10 (NY) - Séance de Préparation_
 
-# JOURNAL DE BORD DU GÉRANT - SÉANCE DE SUIVI (04/12/2026)
+# JOURNAL DE BORD DU GÉRANT - SÉANCE DE PRÉPARATION (07/12/2026)
 
 ## 1. Contexte de Marché & Régime Macro
-- **Tendance de fond (Règle Faber 10 mois)** : HAUSSIÈRE (S&P 500 fin nov à 732,13 $ vs SMA10M 729,99 $, +0,3 %). Tailles de position normales.
-- **Atmosphère du marché (Séance du 04/12)** :
-  - Marché sous pression générale menée par la Tech/IA (SPY -1,4 %, QQQ -2,5 %, IWM 0,0 %, DIA -0,4 %) suite aux inquiétudes sur Nvidia.
-  - Résistance exceptionnelle du portefeuille Qualité (défensifs et financières en hausse relative : SPGI +2,3 %, VRTX +1,6 %, GILD +1,5 %, ABBV +1,1 %, DUK +0,6 %, V +0,3 %, LMT +0,6 %).
+- **Tendance de fond (Règle Faber 10 mois)** : HAUSSIÈRE (S&P 500 fin nov à 732,13 $ vs SMA10M 729,99 $, +0,3 %). Tailles de position normales applicables.
+- **Atmosphère du marché** :
+  - Consolidation globale modérée (SPY -5,0 % sur 1 mois, mais stabilisé sur 5j à -0,1 % ; QQQ +0,6 % sur 5j).
+  - Tendance de fond soutenue par les secteurs Industrie (XLI +3,1 % sur 5j), Énergie (XLE +2,0 %) et Services publics (XLU +1,5 %).
+  - Largeur du marché : 56 % des grandes valeurs restent au-dessus de leur SMA200.
 
-## 2. Événements de la Séance & Transactions
-- **PG (Procter & Gamble)** : **Vente automatique sur Take-Profit (TP) à 177.71 $** (+780.62 $ de plus-value réalisée). Objectif atteint avec succès.
-- **LMT (Lockheed Martin)** : **Achat exécuté de 9 actions à 623.48 $** (Source: equilibre-1).
-  - Montant : 5 611,32 $ (~5.7 % du compte). Stop Loss : 585.54 $ (-6.0 %). Take Profit : 697.67 $ (+12.0 %).
-  - Rationale : Entrée stratégique sur le secteur Industriels (0 % -> 5.7 %), secteur le plus fort sur 5j (+3.4 %). Titre solide (PER 18.7x attendu, ROE 80 %, FCF 5.6 Md$), tendance haussière claire au-dessus des SMA20/50/200.
+## 2. Décisions de la Séance & Stratégie
+- **Décision d'arbitrage / d'achat** : **STATU QUO / AUCUN ORDRE PLANIFIÉ**
+  - **Motif** : Le portefeuille est à son plafond maximal de **10/10 positions actives**. Aucune thèse de détention n'est affaiblie ou invalidée. Les 4 analystes s'accordent à l'unanimité sur le maintien de l'ensemble des lignes actuelles.
+  - **Garde-fou** : Conformément à la règle "Ne pas céder à la rotation forcée", nous ne vendons aucune ligne en gain ou saine uniquement pour faire de la place.
 
 ## 3. État du Portefeuille & Allocations (10/10 positions actives)
-- **Valeur du compte** : 97 975,11 $ | **Cash disponible** : 39 605,35 $ (~40.4 % du compte).
-- **Positions actives (10/10 - Plafond de diversification atteint)** :
-  1. **DUK** (Utilities - 7.4 %) : +6.65 % | Stop à 123.92 $ (PRU). TP 138.69 $. (Protégé au PRU).
-  2. **SPGI** (Finances - 5.7 %) : +5.13 % | Stop à 446.59 $ (PRU). TP 511.41 $. (Protégé au PRU).
-  3. **V** (Finances - 4.8 %) : +3.52 % | Stop à 416.21 $ (PRU). TP 466.20 $. (Protégé au PRU).
-  4. **VRTX** (Santé - 5.5 %) : +3.40 % | Stop à 435.00 $. TP 522.00 $.
-  5. **LIN** (Matériaux - 6.5 %) : +1.76 % | Stop à 480.61 $. TP 597.52 $.
-  6. **AAPL** (Tech - 7.1 %) : +0.92 % | Stop à 322.57 $. TP 384.34 $.
-  7. **LMT** (Industriels - 5.7 %) : +0.00 % | Stop à 585.54 $. TP 697.67 $. (Nouvelle ligne).
-  8. **SHEL** (Énergie - 7.1 %) : -0.07 % | Stop à 93.91 $. TP 109.70 $.
-  9. **GILD** (Santé - 3.4 %) : -0.62 % | Stop à 160.94 $. TP 202.93 $.
-  10. **ABBV** (Santé - 3.5 %) : -0.85 % | Stop à 273.06 $. TP 325.34 $.
+- **Valeur du compte** : 98 097,60 $ | **Cash disponible** : 39 605,35 $ (~40,4 % du compte).
+- **Sécurisation des positions (4/10 sécurisées au PRU ou en gain verrouillé)** :
+  1. **DUK** (Utilities - 7,4 %) : +6.64 % | Stop à 123.92 $ (PRU). TP 138.69 $. (Sécurisé au PRU).
+  2. **SPGI** (Finances - 5,7 %) : +5.05 % | Stop à 446.59 $ (PRU). TP 511.41 $. (Sécurisé au PRU).
+  3. **VRTX** (Santé - 5,0 %) : +4.60 % | Stop suiveur relevé à 486.73 $ (+3,1 % de bénéfice garanti). TP 522.00 $. (Gain verrouillé).
+  4. **V** (Finances - 4,8 %) : +3.56 % | Stop à 416.21 $ (PRU). TP 466.20 $. (Sécurisé au PRU).
+  5. **LIN** (Matériaux - 6,5 %) : +1.71 % | Stop à 480.61 $. TP 597.52 $.
+  6. **AAPL** (Tech - 7,0 %) : +0.71 % | Stop à 322.57 $. TP 384.34 $.
+  7. **LMT** (Industriels - 6,4 %) : +0.53 % | Stop à 585.54 $. TP 697.67 $.
+  8. **SHEL** (Énergie - 7,1 %) : -0.18 % | Stop à 93.91 $. TP 109.79 $.
+  9. **GILD** (Santé - 3,4 %) : -0.28 % | Stop à 160.94 $. TP 202.93 $.
+  10. **ABBV** (Santé - 3,5 %) : -0.43 % | Stop à 273.06 $. TP 325.34 $.
 
-## 4. Bilan & Stratégie
-- **Excellente résilience globale** face à la baisse du marché grâce aux valeurs défensives et financières.
-- **Diversification renforcée** sur 7 secteurs (Utilities, Finances, Santé, Matériaux, Tech, Industriels, Énergie). Aucun secteur ne dépasse les plafonds autorisés (Santé ~12.4 % total).
-- **Gestion des risques stricte** : 3 positions (DUK, SPGI, V) totalement sécurisées au PRU.
-- **Portefeuille complet (10/10)** : Aucune nouvelle acquisition sans invalidation ou sortie sur Take-Profit.
+## 4. Répartition Sectorielle & Risque
+- Diversification équilibrée sur **7 secteurs** : Santé (~12,0 %), Utilities (7,4 %), Énergie (7,1 %), Tech (7,0 %), Industriels (6,4 %), Matériaux (6,5 %), Finances (10,5 %). Aucun secteur ne dépasse le plafond de 35 %.
+- Capital à risque résiduel fortement limité grâce à la protection par stops remontés.
 
-## 5. Surveillance Prochaine Session
-- Prochains résultats sur le portefeuille : Aucun au cours des 14 prochains jours (prochains résultats sur LMT et DUK fin janvier 2027).
-- Suivi du comportement de LMT et de la tenue de la Tech (AAPL) face aux turbulences sectorielles.
+## 5. Surveillance pour les Prochaines Sessions
+- Prochains résultats trimestriels sur nos lignes : Aucun dans les 14 prochains jours (prochaines annonces fin janvier 2027).
+- Suivi du comportement du marché lors de la réouverture cet après-midi (15h30 Paris).

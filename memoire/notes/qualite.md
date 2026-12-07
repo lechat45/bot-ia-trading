@@ -1,13 +1,18 @@
-_Mis à jour : 2026-12-04 19:01 (Paris)_
+_Mis à jour : 2026-12-07 09:02 (Paris)_
+
+_Mis à jour : 2026-12-07 09:05 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 04/12/2026 (Séance de Suivi - Bourse ouverte)
+- Date : 07/12/2026 (Séance de Préparation - Bourse fermée)
 
-## Diagnostic des positions du portefeuille (9/10 positions) :
-- **Excellente résilience globale** : Malgré la baisse du marché (S&P 500 -1.4%, Nasdaq -2.5%), l'ensemble de nos positions de Qualité montre une nette force relative (SPGI +2.3%, DUK +0.6%, VRTX +1.6%, GILD +1.5%, ABBV +1.1%, V +0.3%, SHEL +0.2%, LIN +0.1%, AAPL 0.0%).
-- **Protections actives** : Les stops suiveurs automatiques au prix d'achat sont déjà actifs sur DUK (+6.7%), SPGI (+5.6%) et V (+3.7%), annulant le risque sur ces positions.
-- **Thèses intactes** : Aucune dégradation fondamentale ou invalidation technique sur nos 9 positions (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX).
+## Diagnostic des 10 positions du portefeuille (10/10 positions) :
+- **Santé globale excellente** : Malgré la mollesse relative des indices (S&P 500 -5.0% sur 1 mois), nos 10 positions de Qualité maintiennent une force relative remarquable et des structures haussières intactes.
+- **Rappels de protection** : Stops suiveurs/au prix de revient déjà en place sur DUK (+6.6%), SPGI (+5.1%) et V (+3.6%).
+- **Thèses valides à 100%** : Aucune dégradation fondamentale ni cassure technique sur l'ensemble du portefeuille (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX, LMT).
 
-## Décision de la séance :
-- **Statut-quo / Conservation stricte** : Aucune position ne justifie une coupe prématurée ou une revente. Les liquidités (~45.2k$, soit ~46% du portefeuille) apportent la protection idéale dans la volatilité actuelle du marché tech/IA.
-- **Liste de surveillance Qualité** : KO, WMT, PG à surveiller lors de la prochaine session de préparation si un repli sur SMA50 offre un point d'entrée idéal.
+## Décision stratégique :
+- **Conservation stricte / Statut-quo** : Le portefeuille étant saturé à 10/10 positions et aucune thèse n'étant affaiblie, la vente d'une position techniquement saine est proscrite par nos règles de discipline. Aucun ordre d'achat ni de vente n'est donc soumis.
+- **Matelas de liquidités** : ~39.6 k$ (soit ~40.4% du portefeuille), apportant la flexibilité et la protection nécessaires.
+
+## Watchlist de Qualité (en cas d'arbitrage ultérieur) :
+- **WMT, KO, CB, ICE** : Titres de qualité solide en repli sain sur leurs supports, à garder en réserve en cas de libération d'un slot par prise de bénéfices (TP).

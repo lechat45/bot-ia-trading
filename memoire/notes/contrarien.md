@@ -1,12 +1,12 @@
-_Mis à jour : 2026-12-04 19:01 (Paris)_
+_Mis à jour : 2026-12-07 09:02 (Paris)_
 
-_Mis à jour : 2026-12-04 13:15 (New York)_
+_Mis à jour : 2026-12-07 09:02 (Paris)_
 
-- Portefeuille : 9/10 positions. Cash disponible : ~45k $. 
-- Action proposée : Achat SAP (5 800 $, SL -6%, TP +12%). Thèse contrarienne : Correction sectorielle excessive (-14% sur 1 mois), RSI 28, fondamentaux très solides (Dette/FP 23%, FCF 10Md$). Stabilisation sur la SMA200 (191.8$).
-- Suivi positions :
-    * ABBV et GILD se stabilisent après une légère faiblesse initiale, rebondissant de +1% à +1.5% aujourd'hui. Thèses maintenues.
-    * DUK et SPGI continuent de bien se comporter (+6% de gain). Le stop suiveur automatique protège ces gains.
-- Marché : Sous pression sur le secteur Tech (Nvidia, IA) mais les valeurs de qualité (SAP) offrent des points d'entrée à rabais.
-- A surveiller : La stabilisation de SAP au-dessus de 200$. Prochain catalyseur majeur : Résultats SAP fin janvier 2027.
-- Prochaines cibles potentielles : ASML (en attente de stabilisation RSI > 30) ou NVO si le secteur pharmaceutique européen continue de consolider sur des supports majeurs.
+- Portefeuille : 10/10 positions atteint (100% de la limite en nombre de positions). Cash disponible : ~39,6k $ (~40%).
+- Décision de la séance : Abstention de toute nouvelle proposition d'achat et de vente.
+  * Motif : Le portefeuille compte 10 positions ouvertes (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX, LMT). Conformément aux règles d'équipe et aux leçons retenues, toute nouvelle proposition d'achat est bloquée en 10/10 positions à moins d'arbitrer une thèse dégradée.
+  * Vérification des positions : Les positions actuelles (notamment ABBV, GILD, SHEL) restent saines, au-dessus de leurs supports majeurs et sans invalidation de thèse. Vendre une position saine uniquement pour forcer un roulement détruirait de la valeur.
+- Suivi des opportunités contrariennes en attente :
+  * SAP (204,61 $) : En survente (RSI 27), stabilisation en cours sur SMA200. À réévaluer dès qu'un emplacement se libère ou après publication des résultats.
+  * ASML (1322,76 $) : RSI 36, réaction exagérée à la révision de guidance, fondamentalement solide. À conserver en watchlist prioritaire contrarienne.
+- Prochaine étape : Veille sur les invalidations/sorties potentielles des positions existantes avant de proposer un redéploiement contrarien.
