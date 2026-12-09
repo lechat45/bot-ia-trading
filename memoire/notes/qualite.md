@@ -1,21 +1,24 @@
-_Mis à jour : 2026-12-08 09:02 (Paris)_
+_Mis à jour : 2026-12-09 09:02 (Paris)_
+
+_Mis à jour : 2026-12-09 09:02 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 08/12/2026 (Séance de Préparation - Bourse fermée)
+- Date : 09/12/2026 (Séance de Préparation - Bourse fermée)
 
 ## Diagnostic du portefeuille (10/10 positions) :
-- **Force relative confirmée** : Le S&P 500 faiblit (-1.5% sur 5j, -1.7% sur 1m), mais notre portefeuille de Qualité surperforme nettement.
-- **Vérification technique approfondie** :
-  - **ABBV** (289.54$) : Repli très sain (RSI 45), bien installé au-dessus de SMA50 (283.81$) et SMA200 (243.40$). Thèse intacte.
-  - **GILD** (173.33$) : Force relative supérieure (+3.5% sur 1m), cours au-dessus des SMA20/50/200. Thèse intacte.
-  - **LMT** (618.33$) : Dynamique haussière très solide (+7.9% sur 1m), au-dessus des SMA20/50/200. Thèse intacte.
-  - **DUK, V, SPGI, AAPL, LIN, SHEL, VRTX** : Structures saines, stops suiveurs / au prix de revient actifs sur DUK, SPGI, V.
-- **Thèses 100% valides** : Aucune dégradation fondamentale ou technique justifiant une sortie anticipée.
+- **Santé globale & Tendance** : 10/10 positions évoluent au-dessus de leur moyenne mobile à 200 jours (SMA200), confirmant la force relative du portefeuille dans une phase d'hésitation des indices majeurs (S&P 500 -1.5% sur 1 mois, QQQ -1.1%).
+- **Évolution technique des positions** :
+  - **V** (437.20$) : Sur ses plus hauts historiques (écart 0%), RSI 66, stop au PR actif (+5.04% de gain).
+  - **SPGI** (478.56$) : Dynamique très solide (+7.16% de gain), RSI 69, stop au PR actif.
+  - **DUK** (130.68$) : Proche de ses plus hauts (-1.1%), RSI 55, stop au PR actif (+5.46% de gain).
+  - **AAPL, VRTX, SHEL, ABBV, LMT, LIN, GILD** : Thèses parfaitement intactes, aucune cassure de niveau clé ou d'invalidation fondamentale.
+- **Gestion des risques** : Sécurisation automatique par le code (stops au PR) sur les lignes en gain notable (DUK, V, SPGI).
 
 ## Décision et Posture Stratégique :
-- **Portefeuille plein (10/10 positions)** : Conformément aux règles d'équipe, aucun achat ne peut être soumis sans libération préalable d'un slot.
-- **Pas de rotation forcée** : Aucune position ne présentant de faiblesse ni d'invalidation, nous maintenons 100% des positions pour maximiser les gains latents et éviter tout coût d'opportunité inutile.
-- **Liquidités préservées** : 39,6 k$ en réserve (~40,4% du portefeuille), prêtes à être déployées sur repli d'un leader si un slot se libère.
+- **Portefeuille à capacité maximale (10/10)** : Aucune dégradation ne justifiant un arbitrage de sortie, il convient d'éviter toute rotation forcée inutile qui pénaliserait la performance et ajouterait des frais.
+- **Règles de discipline** : Maintien strict du portefeuille pour laisser courir les profits.
+- **Liquidités** : 39.6 k$ en réserve (39.5% des actifs), garantissant une protection face à la volatilité globale.
 
-## Watchlist Qualité (en réserve) :
-- **WMT, KO, CB, ICE** : Titres solides à surveiller en cas de prise de bénéfices (TP touché) sur une position actuelle.
+## Watchlist Qualité (Candidats en réserve) :
+- **UNP (Union Pacific)** : Profil d'excellence (CA +15.3%, Marge op. 40.8%, ROE 38.7%, PER/Croissance 1.28). Candidate prioritaire en cas de libération d'un slot.
+- **WMT, KO, CB, ICE** : En observation.
