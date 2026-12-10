@@ -1,15 +1,11 @@
-_Mis à jour : 2026-12-10 09:02 (Paris)_
+_Mis à jour : 2026-12-10 19:01 (Paris)_
 
-_Mis à jour : 2026-12-10 09:02 (Paris) - Séance de Préparation_
+_Mis à jour : 2026-12-10 19:01 (Paris) - Séance de Suivi_
 
-- **État du portefeuille (10/10 positions)** : Le compte est au maximum de sa capacité d'accueil (10 positions ouvertes), bloquant tout nouvel achat en l'absence de vente.
-- **Diagnostic technique des 10 positions (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX, LMT)** :
-  - 100 % des positions évoluent solidement au-dessus de leurs moyennes mobiles SMA50 et SMA200.
-  - Aucune dégradation fondamentale, ni alerte technique sur les supports ou volumes.
-  - Plusieurs stops suiveurs automatiques / de protection sont actifs (DUK à prix de revient, V, SPGI, VRTX, AAPL).
-  - LMT s'est bien redressé (+2,5 % sur 5j, cours > SMA20 et SMA50).
-- **Watchlist Momentum / Élan de fond (à surveiller si un slot se libère)** :
-  - **MRNA (Moderna)** : Priorité #1 si libération d'un emplacement (perf 12_1: +861.6 %, perf 3m: +83,4 %, cours: 250,43 $, RSI: 73).
-  - **AZN (AstraZeneca)** : Force relative intacte dans la santé.
-  - **LMT / VRTX** : Excellente tenue relative en cas de rotation sectorielle.
-- **Décision de séance** : Statu quo strict (0 achat, 0 vente). Respect strict de la leçon d'équipe proscrivant la rotation forcée tant que les thèses actuelles demeurent entièrement valides.
+- **Contexte de marché** : Sell-off généralisé sur New York (S&P 500 -2,4 %, Nasdaq -2,5 %, Dow Jones -2,7 %). Le secteur technologie (XLK -6,7 % sur 5j) souffre le plus, tandis que la Santé (XLV) et les Utilities résistent mieux.
+- **Portefeuille (10/10 positions, liquidités : 39,6k$)** :
+  - Portefeuille plein (10/10 positions). Aucune ouverture possible sans vente.
+  - Toutes les positions restent protégées par leurs stop-loss respectifs.
+  - **GILD** : Résiste bien (-1.3% aujourd'hui, cours 169.35 $ > SMA50 163.46 $). Force relative supérieure au secteur santé et au SPY.
+  - **AAPL** : Résiste brillamment face à la chute du secteur tech (-0.9 % sur 5j vs -6.7 % pour XLK). Cours à 343.76 $ proche de la SMA50 (345.72 $). Stop maintenu à 322.57 $.
+- **Décision de séance** : Statu quo (0 vente, 0 achat). Respect de la règle contre la rotation forcée. La protection du capital est assurée par le système de stops automatiques et suiveurs.
