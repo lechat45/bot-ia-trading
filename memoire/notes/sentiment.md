@@ -1,14 +1,15 @@
-_Mis à jour : 2026-12-09 09:02 (Paris)_
+_Mis à jour : 2026-12-10 09:02 (Paris)_
 
-_Mis à jour : 2026-12-09 09:02 (Paris) - Séance de Préparation_
+_Mis à jour : 2026-12-10 09:02 (Paris) - Séance de Préparation_
 
-- **État du portefeuille (10/10 positions)** : Le compte est saturé (10 positions ouvertes), interdisant tout nouvel achat sans vente d'une position existante.
-- **Santé des 10 positions actuelles (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX, LMT)** :
-  - Diagnostic technique excellent : 100 % des positions évoluent confortablement au-dessus de leurs SMA50/SMA200.
-  - Aucune dégradation fondamentale ni cassure de niveau clé (support / SMA20/50).
-  - Les trailing stops automatiques protègent déjà les plus-values accumulées sur DUK, SPGI, V, VRTX, AAPL, etc.
-- **Watchlist Momentum & Élan de fond** :
-  - **MRNA (Moderna)** : Priorité #1 en cas de libération d'un slot. Momentum exceptionnel (perf 12_1: +818 %, perf 3m: +89,1 %, cours: ~256,42 $, écart au PH: -4,7 %, RSI: 71).
-  - **AZN (AstraZeneca)** : Force relative remarquable (perf 12_1: +110,3 %, perf 3m: +19,9 %, écart PH: -9,1 %, RSI: 60).
-  - **PANW / CRWD** : Élan sectoriel fort dans la cybersécurité (PANW +50,1 % sur 1 mois, CRWD +18,6 % sur 1 mois).
-- **Décision de séance** : Statu quo strict (0 achat, 0 vente). Respect rigoureux de la lecon d'équipe contre la rotation forcée.
+- **État du portefeuille (10/10 positions)** : Le compte est au maximum de sa capacité d'accueil (10 positions ouvertes), bloquant tout nouvel achat en l'absence de vente.
+- **Diagnostic technique des 10 positions (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX, LMT)** :
+  - 100 % des positions évoluent solidement au-dessus de leurs moyennes mobiles SMA50 et SMA200.
+  - Aucune dégradation fondamentale, ni alerte technique sur les supports ou volumes.
+  - Plusieurs stops suiveurs automatiques / de protection sont actifs (DUK à prix de revient, V, SPGI, VRTX, AAPL).
+  - LMT s'est bien redressé (+2,5 % sur 5j, cours > SMA20 et SMA50).
+- **Watchlist Momentum / Élan de fond (à surveiller si un slot se libère)** :
+  - **MRNA (Moderna)** : Priorité #1 si libération d'un emplacement (perf 12_1: +861.6 %, perf 3m: +83,4 %, cours: 250,43 $, RSI: 73).
+  - **AZN (AstraZeneca)** : Force relative intacte dans la santé.
+  - **LMT / VRTX** : Excellente tenue relative en cas de rotation sectorielle.
+- **Décision de séance** : Statu quo strict (0 achat, 0 vente). Respect strict de la leçon d'équipe proscrivant la rotation forcée tant que les thèses actuelles demeurent entièrement valides.
