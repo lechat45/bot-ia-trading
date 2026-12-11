@@ -1,20 +1,24 @@
-_Mis à jour : 2026-12-10 19:01 (Paris)_
+_Mis à jour : 2026-12-11 09:02 (Paris)_
 
-Analyste Équilibre - Carnet de Bord (Mis à jour le 2026-12-10 13:01 Paris)
+_Mis à jour : 2026-12-11 09:02 (Paris)_
+
+Analyste Équilibre - Carnet de Bord
 
 1. Diagnostic et Allocation du Portefeuille :
 - Nombre de positions actives : 10 / 10 (DUK, ABBV, AAPL, LIN, V, SPGI, GILD, SHEL, VRTX, LMT).
-- Capital total : ~97 169 USD (Liquidités : ~39 605 USD, soit ~40,7 %).
-- Portefeuille au plafond strict de 10 positions : aucune proposition d'achat formulée en raison de la règle 10/10 et de la robustesse de l'allocation sectorielle actuelle (7 secteurs bien répartis).
+- Capital total : ~96 976 USD (Liquidités : ~39 605 USD, soit ~40,8 %).
+- Portefeuille au plafond strict de 10 positions : aucune proposition d'achat ni de rotation forcée formulée.
+- Répartition sectorielle solide sur 7 secteurs (Utilities, Healthcare, Tech, Basic Materials, Financials, Energy, Industrials).
 
-2. Suivi des positions et Thèses :
-- Marché sous pression aujourd'hui (S&P 500 -2,4%, Nasdaq -2,5%), touché par des craintes de taux et d'ajustements dans la tech/IA.
-- Nos positions affichent une excellente résistance globale :
-  * DUK (+4,0%, stop de protection déjà sécurisé au PR)
-  * V (+3,5%, stop sécurisé au PR) & SPGI (+3,3%, stop sécurisé au PR)
-  * AAPL, SHEL, VRTX, LMT, ABBV maintiennent globalement leurs structures malgré la correction du jour.
-- Aucune rupture de thèse technique majeure : les stop-loss automatiques et les trailing stops protègent efficacement le capital. Conformément aux leçons d'équipe, pas de vente de rotation forcée en l'absence de cassure technique avérée.
+2. Suivi de la Santé des Positions :
+- Le S&P 500 subit une correction (-5,0% sur 5j, -6,3% sur 1 mois), tirée par la Tech (-7,9% sur 5j).
+- Résilience remarquable des 10 lignes du portefeuille :
+  * DUK (+4,2% depuis achat, stop relevé au PR)
+  * V (+3,4%, stop au PR) & SPGI (+3,2%, stop au PR)
+  * LMT (+3,1% sur 1 mois, structure haussière intacte)
+  * AAPL, SHEL, LIN, GILD, VRTX, ABBV conservent une nette force relative face à leurs secteurs respectifs et restent au-dessus de leurs supports majeurs (SMA50/SMA200).
+- Aucune rupture de thèse technique. Les stops automatiques sécurisent la protection du capital.
 
 3. À surveiller :
-- Suivi du coussin de liquidité (~40,7%) pour faire face à la volatilité macro et potentiellement saisir des opportunités en cas de repli plus profond sur des leaders sectoriels non représentés ou sous-pondérés.
-- Surveillance des stops suiveurs automatiques.
+- Maintien du coussin liquide de ~40,8% pour amortir la volatilité macro.
+- Surveillance passive du portefeuille à 10/10 positions. Intervention uniquement en cas d'invalidation explicite d'une thèse.
