@@ -1,20 +1,21 @@
-_Mis à jour : 2026-12-11 19:01 (Paris)_
+_Mis à jour : 2026-12-14 09:02 (Paris)_
+
+_Mis à jour : 2026-12-14 09:02 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 11/12/2026 (Séance de Suivi - Bourse ouverte)
+- Date : 14/12/2026 (Séance de Préparation - Bourse fermée)
 
 ## Diagnostic & Suivi Portefeuille :
-- **Environnement de marché** : Rebond technique intraday (S&P 500 +0,9 %, Nasdaq 100 +1,8 %), mais tendance court/moyen terme toujours prudente (S&P 500 -2,5 % sur 5j, -6,6 % sur 1 mois). Tendance 10 mois de Faber haussière (+0,3 %).
-- **État du Portefeuille (9 positions détenues)** :
-  - **Excellente tenue globale** : Capital hautement protégé avec 3 positions bénéficiant d'un stop au Prix de Revient (DUK +3,5 %, V +3,7 %, SPGI +3,7 %).
-  - **Positions en léger repli** : GILD (-3,8 %), LIN (-1,8 %), LMT (-1,5 %), AAPL (-0,5 %) restent dans des limites de retracement acceptables et au-dessus de leurs stops initiaux.
-  - **Réserves de cash** : 46,2 k$ de liquidités disponibles (47,8 % du portefeuille), assurant une flexibilité idéale pour la réallocation lors des prochaines séances de préparation.
+- **Environnement de marché** : Consolidation globale des indices (S&P 500 -3,1 % sur 5j, Nasdaq 100 -2,0 % sur 5j), mais tendance 10 mois de Faber haussière (+0,3 %).
+- **Portefeuille (8 positions)** :
+  - **Cash élevé** : 49,4 k$ disponibles (~51,3 % du capital), offrant des liquidités confortables pour saisir de vraies opportunités Qualité.
+  - **Positions saines** : Les 8 lignes (DUK, ABBV, AAPL, LIN, V, SPGI, VRTX, LMT) restent solides et protégées par des stops au prix de revient ou des stops maîtrisés. Aucune dégradation fondamentale ni violation technique n'a justifié de sortie.
 
-## Décision Analyste Qualité (Séance de Suivi) :
-- **Maintien strict et abstention d'ordre** : Aucune dégradation fondamentale ni rupture technique critique constatée sur les positions du portefeuille.
-- **Respect du cadre disciplinaire** : Laisser courir les gains protégés (DUK, V, SPGI) et laisser les stops suiveurs gérés par le système jouer leur rôle d'amortisseur.
+## Décision & Proposition du Jour :
+- **Idée d'achat soumise (qualite-1)** : **Union Pacific (UNP)** pour un montant de 6 500 $ (~6,7 % du compte, risque 0,46 %).
+  - **Thèse Qualité** : Croissance CA 15,3 %, Marge op. 40,8 % (vs 16,3 % secteur), ROE 38,7 %, FCF 5,1 Md$, PER attendu 19,8x (PEG 1,25).
+  - **Timing technique** : Repli sain de -5,1 % sur 5j, cours (286,65 $) sous la SMA50 (292,40 $) mais au-dessus de la SMA200 (275,20 $), RSI 51,0.
+  - **Niveaux** : Stop loss -7,0 % (266,58 $), Take profit +15,0 % (329,65 $).
 
-## Perspectives & Watchlist Qualité (Préparation prochaine) :
-- Surveiller la consolidation des leaders de qualité à fort ROE et marges élevées en vue de la réallocation de cash lors de la prochaine séance de préparation :
-  1. **UNP (Union Pacific)** : Transports/Ferroviaire - Marge op. 40.8%, ROE 38.7%, Croissance CA 15.3%, PER attendu 19.7.
-  2. **BLK (BlackRock)** : Services Financiers - Marge op. 36.7%, Croissance CA 19.1%, Dette/FP 22%, PER attendu 16.8.
+## Perspectives & Watchlist :
+- Suivre les prochaines opportunités de repli sur leaders de qualité (ex: COST en cas de retracement sur sa valorisation, ou de nouveaux leaders faibles en volatilité).

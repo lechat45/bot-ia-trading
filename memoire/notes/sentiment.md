@@ -1,10 +1,22 @@
-_Mis à jour : 2026-12-11 19:01 (Paris)_
+_Mis à jour : 2026-12-14 09:02 (Paris)_
 
-_Mis à jour : 2026-12-11 13:05 (NY) - Séance de Suivi_
+_Mis à jour : 2026-12-14 09:02 (Paris) - Séance de Préparation_
 
-- **Analyse du Portefeuille & des Positions** :
-  - **GILD** : Repli sous la SMA20 (171.78$) mais maintien au-dessus de la SMA50 (163.89$) à 168.56$. Le momentum de fond (+43.2% sur 12-1 mois) reste valide. Maintien.
-  - **AAPL** : Légèrement sous la SMA50 (341.48$ vs 345.90$), mais force relative remarquable par rapport au secteur Tech (XLK -9.9% sur 1 mois vs AAPL -3.9%). Thèse non invalidée, stop à 322.57$ actif.
-  - **Autres positions** (DUK, V, SPGI, ABBV, VRTX, LIN, LMT) : Stops au prix de revient ou stops suiveurs actifs pour protéger le capital.
-- **Contexte de marché** : Rebond technique du Nasdaq/S&P aujourd'hui. Règle des 10 mois de Faber haussière (+0.3%).
-- **Décision de séance** : Statu Quo. Protection assurée par les stops automatiques, aucune thèse d'élan n'est rompue de manière nette. Preservation du capital et surveillance active.
+- **Contexte Macro/Marché** :
+  - S&P 500 (-7.1% sur 1m) et Nasdaq (-7.1% sur 1m) toujours sous pression mais légers futures en hausse (+0.2%).
+  - Tendance Faber 10 mois haussière (+0.3%). Secteur Communication (XLC) en tête, Énergie/Utilities/Matériaux sous pression.
+
+- **Suivi des Positions en Portefeuille (8 positions actifs)** :
+  - **DUK, V, SPGI** : En gains latents (+2.4% à +3.1%), stops relevés au prix d'achat pour risquer 0$.
+  - **ABBV, AAPL, LIN, VRTX, LMT** : Périmètre sous contrôle, stops actifs (-4% à -6.7%).
+  - AAPL sous surveillance (SMA50 à 345.90$ testée mais force relative conservée par rapport à XLK).
+
+- **Proposition de la séance (Élan d'Actualité / Catalyseur)** :
+  - **Achat SHOP (Shopify Inc.)** :
+    - Montant : 5 500 $ (~5,7 % du portefeuille). Stop Loss : -7.0 % ($149.94, ~1,3 ATR). Take Profit : +14.0 % ($183.80).
+    - Thèse : Volume exceptionnel (3.0x moy20) et hausse de +10.2% le 11/12/2026. Catalyseurs majeurs datés (Inclusion Russell 1000 le 14/12, partenariat Google UCP étendu le 12/12). Force relative exceptionnelle (+18.5% vs XLK sur 1 mois).
+    - Risque identifié : RSI14 à 77 (surachat CT), d'où une taille raisonnée (risque 0.4% du capital).
+
+- **Prochaines étapes** :
+  - Surveiller l'exécution à l'ouverture de Wall Street à 15h30.
+  - Conserver un œil sur l'évolution du secteur Tech global.
