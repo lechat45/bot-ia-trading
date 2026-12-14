@@ -1,21 +1,18 @@
-_Mis à jour : 2026-12-14 09:02 (Paris)_
-
-_Mis à jour : 2026-12-14 09:02 (Paris)_
+_Mis à jour : 2026-12-14 19:01 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 14/12/2026 (Séance de Préparation - Bourse fermée)
+- Date : 14/12/2026 (Séance de Suivi - Bourse ouverte)
 
 ## Diagnostic & Suivi Portefeuille :
-- **Environnement de marché** : Consolidation globale des indices (S&P 500 -3,1 % sur 5j, Nasdaq 100 -2,0 % sur 5j), mais tendance 10 mois de Faber haussière (+0,3 %).
-- **Portefeuille (8 positions)** :
-  - **Cash élevé** : 49,4 k$ disponibles (~51,3 % du capital), offrant des liquidités confortables pour saisir de vraies opportunités Qualité.
-  - **Positions saines** : Les 8 lignes (DUK, ABBV, AAPL, LIN, V, SPGI, VRTX, LMT) restent solides et protégées par des stops au prix de revient ou des stops maîtrisés. Aucune dégradation fondamentale ni violation technique n'a justifié de sortie.
+- **Environnement de marché** : Marché en légère consolidation (S&P 500 -0,7% aujourd'hui, -2,9% sur 5j ; Nasdaq -0,7%). La tendance de fond à 10 mois (Règle de Faber) reste haussière (+0,3%).
+- **Positions actuelles** : 
+  - **AAPL** : En repli (-3,06%, cours 332.75 $), RSI à 34 (proche de la survente), sous sa SMA50 mais au-dessus de sa SMA200 (308.88 $) et de son stop (322.57 $). Les actualités restent excellentes (Citi a relevé son objectif à 400 $ ce jour, plans de produits 2027 solides). La thèse de qualité et de leadership reste intacte, il s'agit d'un repli technique dans une tendance haussière de long terme.
+  - **V** : En gain de +3,02%, proche du seuil de +3,5% pour sécuriser le stop au prix d'achat.
+  - Les autres positions (DUK, ABBV, LIN, SPGI, VRTX, LMT) évoluent de manière saine avec des stops bien positionnés.
 
-## Décision & Proposition du Jour :
-- **Idée d'achat soumise (qualite-1)** : **Union Pacific (UNP)** pour un montant de 6 500 $ (~6,7 % du compte, risque 0,46 %).
-  - **Thèse Qualité** : Croissance CA 15,3 %, Marge op. 40,8 % (vs 16,3 % secteur), ROE 38,7 %, FCF 5,1 Md$, PER attendu 19,8x (PEG 1,25).
-  - **Timing technique** : Repli sain de -5,1 % sur 5j, cours (286,65 $) sous la SMA50 (292,40 $) mais au-dessus de la SMA200 (275,20 $), RSI 51,0.
-  - **Niveaux** : Stop loss -7,0 % (266,58 $), Take profit +15,0 % (329,65 $).
+## Décisions & Actions :
+- Pas de vente d'urgence nécessaire : les thèses fondamentales de nos lignes Quality restent solides malgré la volatilité de court terme.
+- Aucun nouvel ordre d'achat proposé pour l'instant (marché en repli sectoriel, on consolide les positions existantes et on garde le cash).
 
-## Perspectives & Watchlist :
-- Suivre les prochaines opportunités de repli sur leaders de qualité (ex: COST en cas de retracement sur sa valorisation, ou de nouveaux leaders faibles en volatilité).
+## Perspectives :
+- Surveiller le comportement du marché sur les supports et préparer de nouvelles entrées sur repli pour les valeurs de haute qualité disposant de FCF solides et d'un faible endettement.
