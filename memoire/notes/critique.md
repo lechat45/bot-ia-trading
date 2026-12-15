@@ -1,16 +1,8 @@
-_Mis à jour : 2026-12-15 09:02 (Paris)_
+_Mis à jour : 2026-12-15 19:01 (Paris)_
 
-Mis à jour : 2026-12-15 09:02 (Paris)
+_Mis à jour : 2026-12-15 19:05 (Paris)_
 
-- Notes de Critique - 2026-12-15 (Préparation) :
-  1. sentiment-1 (AMGN - Achat $14 250.60 / 30 actions) : Avis RÉSERVE.
-     - Vérifications : Prix 475.02 $, Momentum 12-1 à +50.2%, Stop 5.0% (451.27 $ / 2.1 ATR, sous SMA50 @ 450.84 $). R/R 2.4.
-     - Synthèse : Momentum et technique parfaits, mais la taille de position est excessive ($14 250, soit 14.8% du compte), d'autant que le secteur Santé compte déjà ABBV et VRTX. Recommandation d'ajuster le montant à $7 125 (15 actions).
-
-  2. contrarien-1 (ASML - Achat $3 814.77 / 3 actions) : Avis OK.
-     - Vérifications : Prix 1271.59 $, repli 3 mois -20.0%, PER attendu 19.9x, FCF 10.4 Md$, ROE 65.6%, RSI14 à 38.0. Stop 9.0% ($1 157) préservant le support des 1150 $. R/R 2.22. Résultats dans 43j.
-     - Synthèse : Thèse contrarienne saine sur un actif de grande qualité fondamentale, avec un montant prudent ($3 815, 4% du compte).
-
-  3. equilibre-1 (VZ - Achat $5 966.73 / 123 actions) : Avis OK.
-     - Vérifications : Prix 48.51 $, Force relative +4.2% / 1m vs SPY -7.9%. SMA20 (47.37$), SMA50 (45.82$), SMA200 (46.07$). PER attendu 9.1x, FCF 16 Md$, dividende 5.83%. Stop 5.5% ($45.84, 2.6 ATR) sous SMA50. R/R 2.0. Résultats dans 44j.
-     - Synthèse : Idéal pour introduire les Services de Communication (0% du portefeuille), profil défensif solide et excellent ajustement du risque.
+- Notes de Critique - 2026-12-15 (Suivi) :
+  1. contrarien-1 (SAP - Achat $12 551.36 / 64 actions) : Avis RÉSERVE.
+     - Vérifications : Prix ref $196.12, PER prospectif 20.7x, Marge Op 29.1%, ROE 18.2%, Dette/FP 23.0%, FCF $10Md, Prochains résultats dans 44j (2027-01-28). Stop loss 4.5% ($187.30), TP 12.0% ($219.65).
+     - Synthèse : Les fondamentaux et la configuration contrarienne sont solides suite au repli (-16.6% sur 1m). Cependant, le montant proposé ($12 551.36, soit ~13% du portefeuille) est trop élevé pour un niveau de confiance "moyen". Recommandation d'ajuster le montant à ~$10 000 (51 actions) pour équilibrer le profil de risque et préserver des liquidités.
