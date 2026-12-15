@@ -1,18 +1,21 @@
-_Mis à jour : 2026-12-14 19:01 (Paris)_
+_Mis à jour : 2026-12-15 09:02 (Paris)_
+
+_Mis à jour : 2026-12-15 09:05 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 14/12/2026 (Séance de Suivi - Bourse ouverte)
+- Date : 15/12/2026 (Séance de Préparation - Bourse fermée)
 
-## Diagnostic & Suivi Portefeuille :
-- **Environnement de marché** : Marché en légère consolidation (S&P 500 -0,7% aujourd'hui, -2,9% sur 5j ; Nasdaq -0,7%). La tendance de fond à 10 mois (Règle de Faber) reste haussière (+0,3%).
-- **Positions actuelles** : 
-  - **AAPL** : En repli (-3,06%, cours 332.75 $), RSI à 34 (proche de la survente), sous sa SMA50 mais au-dessus de sa SMA200 (308.88 $) et de son stop (322.57 $). Les actualités restent excellentes (Citi a relevé son objectif à 400 $ ce jour, plans de produits 2027 solides). La thèse de qualité et de leadership reste intacte, il s'agit d'un repli technique dans une tendance haussière de long terme.
-  - **V** : En gain de +3,02%, proche du seuil de +3,5% pour sécuriser le stop au prix d'achat.
-  - Les autres positions (DUK, ABBV, LIN, SPGI, VRTX, LMT) évoluent de manière saine avec des stops bien positionnés.
+## Diagnostic Portefeuille & Marché :
+- **Environnement de marché** : S&P 500 en rebond modéré sur la séance (+0,4%), mais en consolidation sur 5 jours (-2,9%) et 1 mois (-7,6%). La règle des 10 mois de Faber reste haussière (+0,3%), permettant de maintenir des tailles de positions normales.
+- **Portefeuille existant** : 10 positions occupées sur 10 possibles (Portefeuille 100% saturé en titres, cash disponible de 48,7k $). 
+  - Positions solides à consolider : DUK (+2,21%), V (+3,03%), VRTX (+1,24%).
+  - Positions sous légère pression en raison du repli général du marché : AAPL (-3,11%), LIN (-3,71%), LMT (-2,12%), ABBV (-1,40%), PG (-0,30%).
+  - Aucune thèse de long terme n'est invalidée (toutes les actions restent fondamentalement très solides et au-dessus de leurs stops respectifs).
 
-## Décisions & Actions :
-- Pas de vente d'urgence nécessaire : les thèses fondamentales de nos lignes Quality restent solides malgré la volatilité de court terme.
-- Aucun nouvel ordre d'achat proposé pour l'instant (marché en repli sectoriel, on consolide les positions existantes et on garde le cash).
+## Décisions & Recommandations :
+- **Saturation des positions** : Le portefeuille comptant déjà 10 positions ouvertes, le code bloque tout nouvel ordre d'achat sans vente préalable.
+- **Pas d'arbitrage forcé** : Vendre des positions de grande qualité (comme AAPL ou LIN) en repli temporaire détruirait de la valeur. Il convient de faire preuve de patience conformément aux principes Qualité.
+- **Aucune proposition d'ordre ce jour** : Nous conservons les 10 lignes intactes et attendons le franchissement des stops suiveurs ou l'atteinte des TP avant de procéder à de réinvestissements.
 
-## Perspectives :
-- Surveiller le comportement du marché sur les supports et préparer de nouvelles entrées sur repli pour les valeurs de haute qualité disposant de FCF solides et d'un faible endettement.
+## Prochaines étapes :
+- Continuer le suivi des thèses et surveiller le franchissement des seuils de remontée de stop (notamment Visa qui s'approche des +3.5%).
