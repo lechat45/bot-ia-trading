@@ -1,17 +1,21 @@
-_Mis à jour : 2026-12-16 09:02 (Paris)_
+_Mis à jour : 2026-12-16 19:01 (Paris)_
 
-_Mis à jour : 2026-12-16 09:05 (Paris - Séance de Préparation)_
+_Mis à jour : 2026-12-16 19:05 (Paris - Séance de Suivi)_
 
 Analyste Équilibre - Carnet de Bord
 
-1. Reconstitution & Ajustement du Portefeuille :
-- Vente intégrale proposée sur LIN (Linde plc, Matériaux de base) : la cassure frôleuse puis la clôture sous la SMA200 (488,07 $ vs 497,45 $) brise la thèse de repli sain et justifie une sortie selon les leçons longues de l'équipe (couper sans état d'âme les titres violant leurs moyennes mobiles).
-- Achat proposé de Verizon Communications (VZ) pour 6 000 $ : introduction du secteur Communication Services (0 % du compte), présentant une force relative exceptionnelle (+3,1 % sur 1 mois vs SPY -8,6 %), au-dessus de l'ensemble de ses moyennes mobiles (SMA20, 50, 200), faible volatilité (18 %) et dividende de 5,8 %.
+1. Suivi des Positions en Portefeuille :
+- ABBV (Healthcare) : stable (-1,43 % P&L), stop maintenu à 273,06 $.
+- VRTX (Healthcare) : résilient (+0,28 % P&L), stop maintenu à 486,73 $.
+- PG (Consumer Defensive) : solide (+0,71 % P&L), stop maintenu à 164,52 $.
+- SAP (Technology) : test de la SMA200 (192,57 $ vs SMA200 192,00 $), RSI survendu (29). Stop de protection actif à 187,47 $. Thèse conservée pour l'instant.
+- VZ (Communication Services) : ligne récemment initiée (-0,47 % P&L), stop à 45,33 $.
 
-2. État du Portefeuille et Risques :
-- Liquidités actuelles à ~41 % permettant de traverser la correction en cours (SPY -8,6 % sur 1 mois).
-- Positions sous protection stricte des stops automatisés (DUK, V avec stops au prix de revient ; ABBV, AAPL, VRTX, LMT, PG, SAP en suivi).
+2. Allocation & Liquidités :
+- Cash : ~61 786 $ (65,2 % du compte).
+- Exposition équilibrée sur 4 secteurs : Santé (11,9 %), Tech (10,2 %), Consommation de base (6,4 %), Services de Communication (6,3 %).
+- Niveau de risque maîtrisé (perte maximale combinée en cas d'atteinte des stops = 1,69 % du compte).
 
-3. À surveiller pour les prochaines séances :
-- Exécution de l'arbitrage LIN -> VZ par le gérant.
-- Évolution du secteur industriels (LMT) qui teste son support SMA50.
+3. À surveiller lors des prochaines séances :
+- Tenue du support SMA200 sur SAP (192,00 $).
+- Opportunités d'expansion dans un secteur cyclique/industriel lors de la prochaine séance de préparation si le marché stabilise sa correction.

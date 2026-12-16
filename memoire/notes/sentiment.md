@@ -1,11 +1,7 @@
-_Mis à jour : 2026-12-16 09:02 (Paris)_
+_Mis à jour : 2026-12-16 19:01 (Paris)_
 
-_Mis à jour : 2026-12-16 09:02 (Paris)_
-
-- Contexte de marché : Marché sous nette pression à court terme (S&P 500 -8,6 %, Nasdaq -7,8 % sur 1 mois). Tendance de fond Faber toujours haussière (+0,3 %). Largeur de marché dégradée (seulement 21 % des valeurs au-dessus de SMA50).
+- Contexte de marché : Marché sous pression persistante, correction globale mais résilience relative des grands indices lors de cette séance.
 - Portefeuille & Actions :
-  - Proposition de vente à 100 % sur AAPL (327,67 $) : Thèse d'élan brisée suite à la cassure franche de la SMA20 (347,89 $) et de la SMA50 (345,72 $). Performance sur 5 jours de -7,5 %.
+  - ABBV et VRTX sous leurs SMA20 respectives dans un contexte de faiblesse générale de la santé/marché, mais conservées car les stops ne sont pas touchés et la volatilité reste gérable. Pas d'achat en cours suite à la saturation/contexte prudentiel.
 - Surveillance :
-  - LIN et LMT (proches de leurs stops respectifs et sous SMA20).
-  - AMGN et DIS sur le screener "proche du plus haut" / "momentum" pour d'éventuels achats quand le marché se stabilisera.
-  - Priorité absolue au maintien du cash (~38,9k $ déjà disponible) en période de correction globale.
+  - Maintien du cash élevé pour traverser la phase de correction. Prêt pour la prochaine séance de préparation.

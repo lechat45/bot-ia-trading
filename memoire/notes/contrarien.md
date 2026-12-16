@@ -1,11 +1,10 @@
-_Mis à jour : 2026-12-16 09:02 (Paris)_
+_Mis à jour : 2026-12-16 19:01 (Paris)_
 
-_Mis à jour : 2026-12-16 09:05 (Paris)_
+_Mis à jour : 2026-12-16 19:05 (Paris)_
 
-- **Statut Portefeuille** : 9 positions actives (incluant SAP, DUK, ABBV, AAPL, LIN, V, VRTX, LMT, PG). Cash ~38.9k $ (~41%).
+- **Statut Portefeuille** : 5 positions actives (ABBV, VRTX, PG, SAP, VZ). Cash et liquidités largement suffisants.
 - **Suivi Contrarien** :
-  - **SAP** (détenu) : Thèse valide. Correction sectorielle en cours de stabilisation, fondamentaux intacts, PER attrayant (20.6 vs secteur). Prochains résultats fin janvier.
-  - **Candidats surveillés** :
-    - **CRM (Salesforce)** : PER attendu très attractif (10.0 vs 18.4 médiane sectorielle), FCF massif (17.2 Md$), marge op 21.5%. Chute de -26% sur 1 mois. Toutefois, le RSI à 18.0 indique que la phase de capitulation est encore en cours et que la stabilisation (RSI > 30) n'est pas encore actée (Critère 4 non validé). À surveiller de près.
-    - **ARM Holdings** : Rejeté (PER attendu à 50.6 vs 9.3 médiane sectorielle, critère 3 de valorisation basse non respecté + incertitude short Hunterbrook).
-- **Plan d'action** : Aucune nouvelle proposition ce matin. Attendre le signal de stabilisation (reprise du RSI > 30 et creux technique) sur CRM avant toute soumission d'ordre.
+  - **SAP** (détenu) : Thèse valide. Légère baisse du jour (-1.4%), perte latente minime (-1.95%), stop de protection intact (187.47 $).
+  - **CRM (Salesforce)** : RSI14 tombé à 11.0 (cours à 156.48 $). La phase de capitulation se poursuit violemment. Le Critère 4 (stabilisation avec RSI > 30) n'est toujours PAS validé. Maintien en liste de surveillance prioritaire.
+  - **COIN (Coinbase)** : Chute de -28.8% sur 1 mois, RSI14 remonté à 37.0. À creuser lors de la prochaine séance de préparation (fondamentaux et catalyseurs à vérifier).
+- **Plan d'action** : Aucune nouvelle proposition pour cette séance de suivi. Discipline stricte : attendre une stabilisation claire et complète des critères avant tout achat contrarien.
