@@ -1,18 +1,30 @@
-_Mis à jour : 2026-12-16 19:01 (Paris)_
+_Mis à jour : 2026-12-17 09:02 (Paris)_
 
-# JOURNAL DE BORD DU GÉRANT - SÉANCE DE SUIVI (16/12/2026)
+_Mis à jour : 2026-12-17 09:05 (Paris)_
+
+# JOURNAL DE BORD DU GÉRANT - SÉANCE DE PRÉPARATION (17/12/2026)
 
 ## 1. Contexte du Marché & Portefeuille
-- **Marché** : S&P 500 en rebond technique (+0,7%), tendance de fond toujours haussière selon la règle des 10 mois de Faber (+0,3%). Tailles de position normales autorisées.
-- **Portefeuille** : 5 positions actives (ABBV, VRTX, PG, SAP, VZ). Liquidités élevées suite aux arbitrages et stops de la période (~61 786 $).
-- **Risque global** : 1,68 % du compte, largement sous le plafond de 6 %.
+- **Marché** : S&P 500 en repli court terme (-3,9% sur 5j, -5,9% sur 1m) mais tendance de fond Faber 10 mois haussière (+0,3%). Largeur de marché faible (22% > SMA50). Environnement incertain préconisant la prudence et la diversification.
+- **Portefeuille** : 5 positions actives (ABBV, VRTX, PG, SAP, VZ) + 1 ordre d'achat planifié (LMT). Cash très confortable (~61 786 $ avant ordre, ~55 424 $ après).
+- **Risque global** : 1,55 % actuellement, 1,95 % estimé avec LMT (largement sous le plafond de 6 %).
 
 ## 2. État des Positions Actives
-1. **ABBV (Healthcare)** : Prix 286,47 $ (-1,4% depuis achat) | Stop 273,06 $ | TP 325,34 $
-2. **VRTX (Healthcare)** : Prix 524,62 $ (+0,2% depuis achat) | Stop 486,73 $ | TP 601,88 $
-3. **PG (Consumer Defensive)** : Prix 174,41 $ (+0,7% depuis achat) | Stop 164,52 $ | TP 190,49 $
-4. **SAP (Technology)** : Prix 192,41 $ (-2,0% depuis achat) | Stop 187,47 $ | TP 219.86 $ | Teste actuellement sa SMA200 (192,00 $) avec un RSI à 29 (survendu). Maintenu.
-5. **VZ (Communication Services)** : Prix 47,51 $ (-0,5% depuis achat) | Stop 45,33 $ | TP 52,73 $ | Entrée récente, position stable.
+1. **ABBV (Healthcare)** : Prix 284,48 $ (-2,1% depuis achat) | Stop 273,06 $ (-4,0%) | TP 325,34 $ | Horizon 1-3m | Résultats T4 le 30/01/2027.
+2. **VRTX (Healthcare)** : Prix 516,89 $ (-1,2% depuis achat) | Stop 486,73 $ (-5,8%) | TP 601,88 $ | Horizon 1-3m | Résultats T4 le 09/02/2027.
+3. **PG (Consumer Defensive)** : Prix 172,74 $ (-0,3% depuis achat) | Stop 164,52 $ (-4,8%) | TP 190,49 $ | Horizon 1-3m | Résultats T4 le 21/01/2027.
+4. **SAP (Technology)** : Prix 193,13 $ (-1,7% depuis achat) | Stop 187,47 $ (-2,9%) | TP 219,86 $ | Support SMA200 testé, survendu (RSI 29). Maintenu. Résultats le 28/01/2027.
+5. **VZ (Communication Services)** : Prix 47,82 $ (+0,2% depuis achat) | Stop 45,33 $ (-5,2%) | TP 52,73 $ | Entrée récente, stable.
 
-## 3. Décisions du Jour (Séance de Suivi)
-- **Aucun nouvel ordre passé** : Portefeuille sain, positions gérées avec leurs stops respectifs. SAP teste sa SMA200 dans de bonnes conditions de support, la thèse reste valide. Le cash important (~65% du portefeuille) est conservé en attendant des configurations d'achat plus robustes en séance de préparation.
+## 3. Ordres Planifiés pour l'Ouverture
+- **ACHAT LMT (Lockheed Martin - Industrials)** : ~11 actions pour ~6 362,51 $ (6,7% du compte). Source : qualite-1 (Critique OK). Stop loss à 6,0 % (543,70 $, sous SMA200 et plus bas 20j), Take profit à +12,0 % (647,82 $). Thèse : repli de -7,0% sur 5j ramenant le cours sur SMA50 avec PER attendu de 17,3x, ROE 80,2% et FCF 5,6 Md$. Ouverture stratégique du secteur Industriels (0% jusqu'alors). Catalyseurs F-35/PrSM solides. Résultats T4 dans 40 jours (26/01/2027).
+
+## 4. Propositions Écartées & Décisions
+- **REGN (Sentiment)** : Excellente entreprise mais secteur Healthcare déjà représenté à 11,8% (ABBV, VRTX). Priorité donnée à la diversification sectorielle vers Industrials avec LMT dans ce marché incertain.
+- **LMT (Equilibre)** : Rejetée car doublon avec qualite-1 (qui proposait un stop à 6,0% mieux ajusté sous la SMA200 que 4,2%).
+
+## 5. Calendrier à Surveiller
+- **12/01/2027** : Résultats UNH (rappel actif)
+- **14/01/2027** : Résultats TSM, JPM, BLK
+- **21/01/2027** : Résultats PG
+- **26/01/2027** : Résultats LMT (post-achat)

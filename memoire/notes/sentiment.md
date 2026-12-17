@@ -1,7 +1,6 @@
-_Mis à jour : 2026-12-16 19:01 (Paris)_
+_Mis à jour : 2026-12-17 09:02 (Paris)_
 
-- Contexte de marché : Marché sous pression persistante, correction globale mais résilience relative des grands indices lors de cette séance.
-- Portefeuille & Actions :
-  - ABBV et VRTX sous leurs SMA20 respectives dans un contexte de faiblesse générale de la santé/marché, mais conservées car les stops ne sont pas touchés et la volatilité reste gérable. Pas d'achat en cours suite à la saturation/contexte prudentiel.
-- Surveillance :
-  - Maintien du cash élevé pour traverser la phase de correction. Prêt pour la prochaine séance de préparation.
+- Contexte de marché : Marché toujours sous pression et volatil, mais opportunités identifiées sur les leaders en forte tendance haussière.
+- Portefeuille & Actions : Maintien de nos positions actuelles (ABBV, VRTX, PG, SAP, VZ).
+- Idée proposée : REGN (Regeneron Pharmaceuticals) - Élan de fond et d'actualité solide, soutenu par de récents résultats cliniques positifs et des relèvements d'objectifs par les analystes. Tendance technique claire au-dessus des SMA 20, 50 et 200.
+- Surveillance : Rester vigilant sur l'évolution globale de la largeur du marché et maintenir un matelas de liquidités sain.
