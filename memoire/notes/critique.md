@@ -1,10 +1,10 @@
-_Mis à jour : 2026-12-17 09:02 (Paris)_
+_Mis à jour : 2026-12-18 09:02 (Paris)_
 
-Mis à jour : 2026-12-17 09:02 (Paris)
+Mis à jour : 2026-12-18 09:02 (Paris)
 
 Avis sur propositions :
-- equilibre-1 (LMT) : Rejeté car doublon parfait avec qualite-1 sur le même titre.
-- qualite-1 (LMT) : Ok, excellente diversification sectorielle (défense/industriels), fondamentaux solides (ROE 80 %, FCF 5,6 Md$), stop à 6 % bien positionné sous la SMA200, résultats dans 40 jours.
-- sentiment-1 (REGN) : Ok, élan technique fort (momentum 12-1 à 27 %, prix au-dessus de toutes les moyennes mobiles), catalyseur d'actualité positif (Ordspono), stop de 7 % cohérent (ATR).
+- sentiment-1 (REGN) : Ok, excellente tendance haussière (>SMA20/50/200), RSI 59 équilibré, stop à 5,0 % (971,8 $) bien positionné (>2 ATR), pas de résultats avant 42j.
+- qualite-1 (ICE) : Ok, fundamentals de haute qualité (marge op 53,2 %, PER futur 19,5x), repli technique vers la SMA50 (169,87 $), stop à 6,5 % (162,66 $) sous support, ratio R/R à 2,3x.
+- equilibre-1 (V) : Ok, leader incontesté (marge op 66,3 %, FCF 21 Md$), repli technique sain (RSI 44), stop sous plus bas de 20j (396,70 $). Attention toutefois à la double entrée Financial Services avec ICE.
 
-Notes globales : Le portefeuille valide deux excellentes idées complémentaires (une valeur industrielle de qualité et un élan de santé). Veiller à la gestion des liquidités lors de l'exécution par le gérant.
+Notes globales : Les 3 propositions sont de qualité supérieure et diversifient bien le portefeuille vers les Financial Services (ICE, V) et renforcent l'élan sur la Santé (REGN). Le gérant peut arbitrer entre ICE et V ou prendre les deux sans dépasser la limite sectorielle.

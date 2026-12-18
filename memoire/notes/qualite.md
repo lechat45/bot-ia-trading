@@ -1,21 +1,22 @@
-_Mis à jour : 2026-12-17 19:01 (Paris)_
+_Mis à jour : 2026-12-18 09:02 (Paris)_
+
+_Mis à jour : 2026-12-18 09:02 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 17/12/2026 (Séance de Suivi - Bourse ouverte)
+- Date : 18/12/2026 (Séance de Préparation - Bourse fermée)
 
 ## Diagnostic du Portefeuille :
 - **Nombre de positions** : 6 / 10 positions (ABBV, VRTX, PG, SAP, VZ, LMT).
-- **Cash disponible** : 55 433,44 $ (liquidités utilisables : 50 686 $).
-- **Risque global actuel** : 2,28 % du compte (très inférieur au plafond de 6 %).
+- **Cash disponible** : 55 433,44 $ (liquidités utilisables : 50 681 $).
+- **Risque global actuel** : 2,4 % du compte.
 - **État des positions existantes** :
-  - **ABBV** (-2,2 %) : Maintien, stop à 3,9 % sous le cours.
-  - **VRTX** (0,0 %) : Maintien, stop à 7,0 % sous le cours.
-  - **PG** (-0,8 %) : Maintien, stop à 4,2 % sous le cours.
-  - **SAP** (+0,01 %) : Maintien, RSI à 27 (survendu), au-dessus de la SMA200 (192,02 $ vs 196,33 $). Surveillance étroite du respect de la SMA200.
-  - **VZ** (+0,6 %) : Maintien, stop à 5,6 % sous le cours.
-  - **LMT** (+0,87 %) : Fraîchement ouverte, position solide dans l'industrie de la défense, stop à 6,9 % sous le cours.
+  - **ABBV** (-1,96 %) : Maintien, stop à 4,2 % sous le cours.
+  - **VRTX** (+0,88 %) : Maintien, stop à 7,8 % sous le cours.
+  - **PG** (-0,76 %) : Maintien, stop à 4,3 % sous le cours.
+  - **SAP** (-0,21 %) : Maintien, au-dessus de la SMA200 (195,98 $ vs 192,02 $). RSI à 26.
+  - **VZ** (+1,57 %) : Maintien, stop à 6,5 % sous le cours.
+  - **LMT** (+0,89 %) : Maintien, stop à 6,9 % sous le cours.
 
-## Évaluation de la séance :
-- Portefeuille bien diversifié (Healthcare, Technology, Industrials, Consumer Defensive, Communication Services).
-- Aucune action requise de vente immédiate : les thèses fondamentales et techniques restent globalement respectées, malgré la volatilité de SAP au contact de sa SMA200.
-- Pas de nouvelle proposition d'achat pour l'instant (le compte dispose de 6 positions et le cash est préservé pour respecter les règles de gestion).
+## Proposition émise ce jour :
+- **ICE (Intercontinental Exchange)** : Proposition d'achat `qualite-1` (6 000 $, Stop 6,5 %, TP 15,0 %).
+  - *Thèse* : Leader des services financiers et bourses. Croissance CA +14,7 %, Marge op 53,2 %, PER attendu 19,5x vs 23,6x secteur. Repli sain de -3,6 % sur 5j vers la SMA50 (169,87 $), RSI 42, SMA200 haussière (155,32 $). Force relative marquée vs XLF.

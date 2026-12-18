@@ -1,22 +1,25 @@
-_Mis à jour : 2026-12-17 19:01 (Paris)_
+_Mis à jour : 2026-12-18 09:02 (Paris)_
 
-_Mis à jour : 2026-12-17 13:05 (New York) / Suivi_
+_Mis à jour : 2026-12-18 09:02 (Paris) / Préparation_
 
 Analyste Équilibre - Carnet de Bord
 
-1. Suivi des Positions en Portefeuille (Séance de suivi) :
-- ABBV (Healthcare) : cours 284,17 $, -2,2 % P&L latent. Stop maintenu à 273,06 $ (distance 3,9 %).
-- VRTX (Healthcare) : cours 523,34 $, à l'équilibre (0,0 %). Rebond du jour (+1,2 %). Stop à 486,73 $ (distance 7,0 %).
-- PG (Consumer Defensive) : cours 171,81 $, -0,8 % P&L. Stop à 164,52 $ (distance 4,2 %).
-- SAP (Technology) : cours 196,41 $, rebond amorcé (+1,7 % séance, P&L +0,01 %). Stop maintenu à 187,47 $ (distance 4,6 %).
-- VZ (Communication Services) : cours 48,02 $, gain latent +0,64 %. Stop à 45,33 $ (distance 5,6 %).
-- LMT (Industrials) : exécuté ce matin, cours 582,58 $, gain latent +0,87 %. Stop à 542,38 $ (distance 6,9 %).
+1. État du Portefeuille & Allocations (Séance de préparation) :
+- Liquidités : 55 433 $ (58,4 % du compte).
+- Diversification sectorielle actuelle (6 positions, 5 secteurs) :
+  • Healthcare : 23.8 % (ABBV 11.9 %, VRTX 11.9 %)
+  • Technology : 10.3 % (SAP 10.3 %)
+  • Industrials : 6.7 % (LMT 6.7 %)
+  • Communication Services : 6.4 % (VZ 6.4 %)
+  • Consumer Defensive : 6.3 % (PG 6.3 %)
+  • Financial Services : 0 % (Secteur non représenté)
 
-2. Allocation & Risque Global :
-- Liquidités : 55 433 $ (58,4 % du compte). Matelas protecteur très confortable.
-- Exposition sectorielle (5 secteurs) : Healthcare 11,9 %, Technology 10,3 %, Industrials 6,7 %, Consumer Defensive 6,3 %, Communication Services 6,3 %.
-- Risque total cumulé : 2 163 $ soit 2,28 % du compte (très inférieur au plafond d'alerte de 6 %).
-- Respect des règles d'or : aucune thèse cassée, aucune position menacée par ses stops.
+2. Proposition du Jour (Amélioration du Portefeuille) :
+- Proposition d'achat sur Visa Inc. (V) pour 6 350 $ (~6,7 % du compte).
+- Objectif : Ouvrir le secteur Financial Services (0 % actuellement) avec un leader mondial ultra-rentable (marge op 66,3 %, ROE 63,5 %, FCF 21 Md$).
+- Technique : Force relative majeure (+18,1 % sur 3 mois vs XLF), au-dessus des SMA50 et SMA200. RSI à 44 en repli sain. Pas de résultats avant 39 jours.
+- Gestion du risque : Stop-loss à 396,70 $ (-6,4 %, sous plus-bas 20 jours), TP à 470,50 $ (+11,0 %), risque engagé à 0,42 % du capital (406 $).
 
-3. Piste sectorielle identifiée pour la prochaine séance de préparation :
-- Finance (secteur actuellement non représenté) : BRK.B (Berkshire Hathaway) présente une volatilité annuelle très faible (15 %) avec un RSI détendu à 34 (repli sain). À étudier pour diversifier le pôle défensif/value.
+3. Suivi des Positions en Cours :
+- Toutes les thèses (ABBV, VRTX, PG, SAP, VZ, LMT) restent solides. Stops inchangés et au-dessus des niveaux de sécurité.
+- Prochaine étape : Suivi en direct du portefeuille pendant la séance de New York.
