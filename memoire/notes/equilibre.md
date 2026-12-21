@@ -1,25 +1,23 @@
-_Mis à jour : 2026-12-18 09:02 (Paris)_
-
-_Mis à jour : 2026-12-18 09:02 (Paris) / Préparation_
+_Mis à jour : 2026-12-21 09:02 (Paris)_
 
 Analyste Équilibre - Carnet de Bord
 
 1. État du Portefeuille & Allocations (Séance de préparation) :
-- Liquidités : 55 433 $ (58,4 % du compte).
-- Diversification sectorielle actuelle (6 positions, 5 secteurs) :
-  • Healthcare : 23.8 % (ABBV 11.9 %, VRTX 11.9 %)
-  • Technology : 10.3 % (SAP 10.3 %)
-  • Industrials : 6.7 % (LMT 6.7 %)
-  • Communication Services : 6.4 % (VZ 6.4 %)
-  • Consumer Defensive : 6.3 % (PG 6.3 %)
-  • Financial Services : 0 % (Secteur non représenté)
+- Liquidités : ~49 666 $ (~51,9 % du compte).
+- Diversification sectorielle actuelle (7 positions, 6 secteurs) :
+  • Healthcare : 12.3 % (ABBV 3.6 %, VRTX 8.2 %)
+  • Technology : 10.4 % (SAP 10.4 %)
+  • Industrials : 6.9 % (LMT 6.9 %)
+  • Communication Services : 6.5 % (VZ 6.5 %)
+  • Consumer Defensive : 6.4 % (PG 6.4 %)
+  • Financial Services : 6.1 % (ICE 6.1 %)
 
 2. Proposition du Jour (Amélioration du Portefeuille) :
-- Proposition d'achat sur Visa Inc. (V) pour 6 350 $ (~6,7 % du compte).
-- Objectif : Ouvrir le secteur Financial Services (0 % actuellement) avec un leader mondial ultra-rentable (marge op 66,3 %, ROE 63,5 %, FCF 21 Md$).
-- Technique : Force relative majeure (+18,1 % sur 3 mois vs XLF), au-dessus des SMA50 et SMA200. RSI à 44 en repli sain. Pas de résultats avant 39 jours.
-- Gestion du risque : Stop-loss à 396,70 $ (-6,4 %, sous plus-bas 20 jours), TP à 470,50 $ (+11,0 %), risque engagé à 0,42 % du capital (406 $).
+- Proposition d'achat sur Berkshire Hathaway (BRK.B) pour 6 000 $ (~6,3 % du compte).
+- Objectif : Renforcer le secteur Financial Services (porté à ~12,4 %) avec le conglomérat le plus solide et défensif du marché.
+- Technique : Volatilité 1 an faible (15,2 %), prix au-dessus des SMA50 et SMA200, RSI à 52, tendance haussière saine.
+- Gestion du risque : Stop-loss à 544,10 $ (-5,7 %, sous le plus-bas 20 jours), TP à ~645 $ (+12,0 %), risque engagé à 0,34 % du capital.
 
 3. Suivi des Positions en Cours :
-- Toutes les thèses (ABBV, VRTX, PG, SAP, VZ, LMT) restent solides. Stops inchangés et au-dessus des niveaux de sécurité.
+- Toutes les positions (ABBV, VRTX, PG, SAP, VZ, LMT, ICE) se portent bien et respectent leurs seuils de sécurité.
 - Prochaine étape : Suivi en direct du portefeuille pendant la séance de New York.

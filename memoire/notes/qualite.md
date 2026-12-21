@@ -1,22 +1,21 @@
-_Mis à jour : 2026-12-18 09:02 (Paris)_
-
-_Mis à jour : 2026-12-18 09:02 (Paris)_
+_Mis à jour : 2026-12-21 09:02 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 18/12/2026 (Séance de Préparation - Bourse fermée)
+- Date : 21/12/2026 (Séance de Préparation - Bourse fermée)
 
 ## Diagnostic du Portefeuille :
-- **Nombre de positions** : 6 / 10 positions (ABBV, VRTX, PG, SAP, VZ, LMT).
-- **Cash disponible** : 55 433,44 $ (liquidités utilisables : 50 681 $).
-- **Risque global actuel** : 2,4 % du compte.
+- **Nombre de positions** : 7 / 10 positions (ABBV, VRTX, PG, SAP, VZ, LMT, ICE).
+- **Cash disponible** : 49 666,69 $ (liquidités sous la barre des 50k, mais au-dessus du seuil critique de 5 %).
 - **État des positions existantes** :
-  - **ABBV** (-1,96 %) : Maintien, stop à 4,2 % sous le cours.
-  - **VRTX** (+0,88 %) : Maintien, stop à 7,8 % sous le cours.
-  - **PG** (-0,76 %) : Maintien, stop à 4,3 % sous le cours.
-  - **SAP** (-0,21 %) : Maintien, au-dessus de la SMA200 (195,98 $ vs 192,02 $). RSI à 26.
-  - **VZ** (+1,57 %) : Maintien, stop à 6,5 % sous le cours.
-  - **LMT** (+0,89 %) : Maintien, stop à 6,9 % sous le cours.
+  - **ABBV** (-1,89 %) : Maintien, stop à 4,2 % sous le cours.
+  - **VRTX** (+0,28 %) : Maintien, stop à 7,3 % sous le cours.
+  - **PG** (+0,62 %) : Maintien, stop à 5,6 % sous le cours.
+  - **SAP** (+1,69 %) : Maintien, stop à 6,1 % sous le cours.
+  - **VZ** (+4,86 %) : Maintien, stop suiveur ou prix d'achat garanti.
+  - **LMT** (+4,08 %) : Maintien, stop sur le prix d'achat.
+  - **ICE** (+0,93 %) : Maintien, stop à 7,7 % sous le cours.
 
-## Proposition émise ce jour :
-- **ICE (Intercontinental Exchange)** : Proposition d'achat `qualite-1` (6 000 $, Stop 6,5 %, TP 15,0 %).
-  - *Thèse* : Leader des services financiers et bourses. Croissance CA +14,7 %, Marge op 53,2 %, PER attendu 19,5x vs 23,6x secteur. Repli sain de -3,6 % sur 5j vers la SMA50 (169,87 $), RSI 42, SMA200 haussière (155,32 $). Force relative marquée vs XLF.
+## Réflexion de Séjour (Préparation) :
+- Le portefeuille est bien diversifié et 7 positions sont actives. Les performances récentes montrent la solidité de la sélection (VZ et LMT en belle hausse, SAP et ICE résilientes).
+- Linde (LIN) a été analysée : excellente entreprise (marge nette 19,3 %, marge op 27,6 %, ROE 17,7 %, dette/FP 65 %) mais son PER attendu est de 25,3x (élevé) et le repli récent (-2,1% sur 5j, RSI à 24) demande prudence. La position est au-dessus de sa SMA200 (497,46 $ vs 494,09 $, très proche).
+- Choix de ne pas proposer d'ordre additionnel ce jour pour préserver un matelas de cash sain (~49k$) et éviter la sur-concentration (déjà 7 positions robustes), respectant la règle d'or « Ne rien faire est une vraie décision ».
