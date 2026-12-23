@@ -1,11 +1,6 @@
-_Mis à jour : 2026-12-22 09:02 (Paris)_
-
-Mis à jour : 2026-12-22 09:02 (Paris)
+_Mis à jour : 2026-12-23 09:02 (Paris)_
 
 Avis sur propositions :
-- equilibre-1 (LLY) : Ok, superbes fondamentaux et repli technique de qualité sur une tendance haussière de long terme.
-- contrarien-1 (ING) : Ok, valorisation attractive et configuration de rebond contrarien cohérente.
-- qualite-1 (LIN) : Ok, excellente diversification sectorielle (Basic Materials), rebond propre sur la SMA200.
-- sentiment-1 (MRNA) : Ok, momentum explosif suite à des catalyseurs cliniques, stop rigoureux à 8%.
+- equilibre-1 (LLY) : Rejet. Données de prix incohérentes (cours de référence déconnecté du cours réel) et stop de 4,5% non validé par l'ATR.
 
-Notes globales : Marché haussier (Faber), opportunités validées sur divers profils (qualité, équilibre, contrarien, sentiment) malgré des limites de portefeuille à surveiller par le gérant (arbitrages nécessaires si 10 positions).
+Notes globales : Portefeuille à 10/10 positions. Aucune nouvelle proposition valide en l'état. Surveillance des positions en cours.

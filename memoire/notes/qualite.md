@@ -1,24 +1,15 @@
-_Mis à jour : 2026-12-22 09:02 (Paris)_
+_Mis à jour : 2026-12-23 09:02 (Paris)_
 
 # Notes - Analyste Qualité
-- Date : 22/12/2026 (Séance de Préparation - Bourse fermée)
+- Date : 23/12/2026 (Séance de Préparation - Bourse fermée)
 
-## Diagnostic du Portefeuille :
-- **Nombre de positions** : 8 / 10 positions (ABBV, VRTX, PG, SAP, VZ, LMT, ICE, BRK.B).
-- **Cash disponible** : 44 470,09 $ (~46 % du portefeuille, situation très saine).
-- **État des positions existantes** :
-  - **ABBV** (-0,73 %) : Maintien, stop à 5,3 % sous le cours.
-  - **VRTX** (+0,19 %) : Maintien, stop à 7,2 % sous le cours.
-  - **PG** (-0,09 %) : Maintien, stop à 4,9 % sous le cours.
-  - **SAP** (+2,45 %) : Maintien, stop à 6,8 % sous le cours.
-  - **VZ** (+5,13 %) : En forte progression, stop suiveur au PRU.
-  - **LMT** (+5,64 %) : En forte progression, stop suiveur au PRU.
-  - **ICE** (+1,56 %) : Maintien, en territoire positif.
-  - **BRK.B** (+0,08 %) : Nouvelle position stable.
+## Diagnostic du Portefeuille & Limites :
+- Le portefeuille est à pleine capacité (10/10 positions : ABBV, VRTX, PG, SAP, VZ, LMT, ICE, BRK.B, LLY, LIN). Le code bloque par conséquent toute nouvelle proposition d'achat (« déjà 10 positions : vendez-en une avant d'en ouvrir une autre »).
+- Cash disponible : 35 441,62 $ (~37 % du portefeuille, situation saine).
 
-## Proposition du jour :
-- **Linde plc (LIN)** : Proposé à l'achat pour 6 000 $ (confiance moyen, risque 0,37 % du compte).
-  - Justification Qualité : Oligopole mondial, marges exceptionnelles (marge op 27,6 %, nette 19,3 %), croissance CA 9,2 %, ROE 17,7 %, dette/FP 65 %, FCF +4,2 Md$.
-  - Rebond technique validé sur la SMA200 (497,57 $) après un repli avec RSI à 34. Clôture à 500,37 $.
-  - Stop à 6,5 % (467,85 $) sous la SMA200 et les creux majeurs. TP à 12,0 % (560,40 $).
-  - Complète le portefeuille en introduisant le secteur Basic Materials (0 % actuellement). Pas de résultats avant 44 jours (04/02/2027).
+## Idées Qualité étudiées pour cette séance :
+- **Chubb Limited (CB)** : Excellente entreprise (assureur P&C mondial, ROE 14,2 %, dette/FP 33 %, FCF 11,2 Md$, RSI à 32, au-dessus de la SMA200). Validée sur le plan fondamental et technique (repli dans la tendance de long terme), mais impossible à proposer à l'achat en raison de la saturation des 10 emplacements du portefeuille. À garder en surveillance prioritaire en cas de libération de cash ou d'arbitrage d'une thèse affaiblie.
+- **Accenture plc (ACN)** : Étudiée via le screener de repli, mais marge opérationnelle (16,5 %) et contexte de court terme moins optimaux par rapport aux standards stricts de l'équipe.
+
+## Prochaine étape :
+- Suivre l'évolution des positions actuelles et guetter une opportunité d'arbitrage si une thèse devait s'essouffler.
