@@ -1,6 +1,6 @@
-_Mis à jour : 2026-12-24 09:02 (Paris)_
+_Mis à jour : 2026-12-28 09:02 (Paris)_
 
-- Contexte de marché : S&P 500 haussier (règle des 10 mois), rotation sectorielle sur Tech, Communication et Énergie.
-- Positions du compte : 10 positions détenues, portefeuille complet. Cash à 31.5%. Les stops sont correctement remontés sur les positions en gain (VZ, LMT, SAP, ICE à l'équilibre).
-- Idée Sentiment du jour : DIS (Walt Disney Co) - élan d'actualité et de fond puissant (proche des plus hauts, prix au-dessus de la SMA20 et SMA50, volumes, relève de prix cibles par Needham et Goldman Sachs). Cependant, le portefeuille est à 10/10 et aucune position actuelle ne justifie une vente agressive ce matin.
-- Décision : S'abstenir de proposer de nouvelles positions tant que le portefeuille est saturé, pour respecter la discipline de non-rotation forcée. Maintenir la surveillance des lignes actuelles.
+- Contexte de marché : S&P 500 haussier (règle des 10 mois), rotation sectorielle sur Communication, Énergie et Industrie.
+- Portefeuille : 10/10 positions, saturation atteinte. Cash à ~31.5%. Les stops sont correctement remontés sur les positions en gain.
+- Idée Sentiment du jour : DIS (Walt Disney Co) - élan de fond et d'actualité très solide (capitalisation 232Md$, prix au-dessus des SMA20/50/200, relève de cibles par Needham à 160$ et Goldman Sachs à 155$, volumes). Cependant, le portefeuille étant à 10/10, aucune proposition d'achat n'est soumise pour éviter la rotation forcée. DIS reste la cible prioritaire en cas de libération de cash.
+- Décision : Maintenir la discipline, observer le comportement des positions actuelles à l'ouverture, et préparer l'arbitrage futur si une position montre des signes d'essoufflement.
