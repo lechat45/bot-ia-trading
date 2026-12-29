@@ -1,3 +1,5 @@
-_Mis à jour : 2026-12-28 09:02 (Paris)_
+_Mis à jour : 2026-12-29 09:03 (Paris)_
 
-Analyse du portefeuille : 10 positions saturées, cash 31,456 USD. VRTX montre faible gain (+0.4%) sans catalyseur, risque de stagnation, vente proposée pour libérer cash et réduire surpondération Healthcare. HSBC suivi contrarien en observation, pas d'action aujourd'hui. Aucun nouveau titre identifié répondant critères contrariens (chute >25%, cause temporaire, fondamentaux solides, stabilisation, catalyseur >7j). Maintien des autres positions.
+Analyste Contrarien - Séance du 29/12/2026.
+Portefeuille actuel saturé à 10/10 positions, cash à 31,456 USD.
+Étude approfondie d'ADBE (Adobe Inc.) : chute de 41% sur un an, PER attendu de 6.7, marges nettes de 27.4%, stabilisation en cours (RSI à 43), et catalyseur de résultats fin mars 2027. Proposition d'achat bloquée par la limite de saturation des 10 positions (nécessite un arbitrage préalable sur une position stagnante ou affaiblie). Suivi des opportunités européennes et contrariennes maintenu pour la prochaine séance.
