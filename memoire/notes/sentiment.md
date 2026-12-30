@@ -1,6 +1,11 @@
-_Mis à jour : 2026-12-29 09:03 (Paris)_
+_Mis à jour : 2026-12-30 09:02 (Paris)_
 
-- Contexte de marché : S&P 500 haussier, tendance solide, largeur de marché correcte, rotation active sur Communication, Énergie et Industrie.
-- Portefeuille : 10/10 positions, saturation atteinte. Cash à ~31.5%. Les stops sont correctement remontés sur les positions en gain. Aucune nouvelle position ne peut être ouverte sans arbitrage préalable.
-- Idée Sentiment du jour validée et en attente : DIS (Walt Disney Co) - élan de fond et d'actualité très solide (capitalisation 231Md$, prix au-dessus des SMA20/50/200, proche de son plus haut 52s à 135.27$, RSI 59, excellents volumes et dynamique sectorielle positive en Communication). Prochains résultats le 2027-02-01 (dans 34 jours, donc largement hors de la zone de danger). DIS reste la cible prioritaire absolue dès qu'un emplacement se libère.
-- Décision : Maintenir la discipline de portefeuille (10/10), observer la bonne tenue des positions actuelles à l'ouverture, et préparer l'arbitrage d'une position moins performante si nécessaire pour intégrer DIS.
+_Mis à jour : 2026-12-30 09:15 (Paris)_
+
+- Marché : S&P 500 stable, tendance de fond haussière confirmée (Faber > 0). Rotation vers l'Énergie et les Matériaux sur 5 jours, mais la Communication reste solide.
+- Portefeuille : Toujours 10/10 positions actives. 
+- Arbitrage prioritaire : VRTX (Vertex Pharma) montre un élan cassé (sous SMA20 et SMA50). Proposé à la vente pour libérer un emplacement.
+- Cible Prioritaire : DIS (Walt Disney Co). L'élan est exceptionnel (perf 3m +29.5%), soutenu par des succès au box-office (Avengers) et des rumeurs de partenariat stratégique (DAZN). Dès que la vente de VRTX est validée et exécutée par le gérant, DIS doit être achetée immédiatement.
+- Surveillance : SAP, VZ et LMT sont en gains solides avec des stops protecteurs au-dessus du prix de revient.
+- Rappels : Résultats UNH le 12/01/2027.
+- Action : Maintenir la pression pour l'entrée sur DIS via l'arbitrage de VRTX.
