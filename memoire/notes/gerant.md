@@ -1,29 +1,19 @@
-_Mis à jour : 2026-12-30 19:01 (Paris)_
+_Mis à jour : 2026-12-31 09:02 (Paris)_
 
-_Mis à jour : 2026-12-30 19:05 (Paris) / 13:05 (NY)_
-
-# JOURNAL DE BORD DU GÉRANT - SÉANCE DE SUIVI (30/12/2026 19:05 Paris)
+# JOURNAL DE BORD DU GÉRANT - SÉANCE DE PRÉPARATION (31/12/2026 09:02 Paris)
 
 ## 1. Contexte Macroéconomique & État du Portefeuille
 - **Régime Macro / Règle de Faber (10 mois)** : S&P 500 au-dessus de sa SMA 10 mois (+0,3 %) -> Régime haussier confirmé. Tailles de positions normales.
-- **Portefeuille** : 9 positions sur 10 max.
-- **Valeur Totale** : ~97 065,68 $ | **Liquidités** : 39 306,31 $ (~40,5 % du compte).
-- **P&L Latent global** : Excellent comportement, 9 positions sur 9 en gain latent.
-- **Protection Risk-Free** : 4 positions sécurisées à risque nul avec stop au PRU (SAP, VZ, LMT, ICE).
+- **Portefeuille** : 9 positions actives (ABBV, PG, SAP, VZ, LMT, ICE, BRK.B, LLLY, LIN) + 1 ordre d'achat planifié (XOM).
+- **Valeur Totale** : ~97 006 $ | **Liquidités** : ~39 306 $ (~40,5 % du compte).
+- **P&L Latent global** : Excellent comportement, toutes les positions actives sont en gain latent.
+- **Protection Risk-Free** : SAP, VZ, LMT, ICE ont leur stop remonté au PRU.
 
-## 2. Exécution & Suivi des Positions
-- **Exécution d'ouverture** : Vente planifiée de **VRTX** exécutée à l'ouverture (15 titres à 523,36 $, +0,30 $ de plus-value). Emplacement libéré, cash disponible de 39,3 k$.
-- **Revue des 9 positions en portefeuille** :
-  1. **ABBV** (+1,0 %) : Thèse intacte, stop à 273,06 $. Résultats le 2027-01-26.
-  2. **PG** (+0,5 %) : Stabilité défensive, stop à 164,52 $.
-  3. **SAP** (+5,4 %) : Rebonds techniques solides (+2,8 % sur 5j). Stop sécurisé au PRU (196,39 $).
-  4. **VZ** (+7,3 %) : Excellente dynamique (+7,3 %). Stop sécurisé au PRU (47,72 $). Approche du TP (52,73 $).
-  5. **LMT** (+9,6 %) : Très forte dynamique sectorielle (+9,6 % de gain latent). Stop sécurisé au PRU (577,57 $). Proche du seuil des +10 % pour le trailing stop automatique.
-  6. **ICE** (+3,4 %) : Tendance haussière confirmée, stop au PRU (174,75 $).
-  7. **BRK.B** (+2,4 %) : Stabilité et diversification financière, stop à 544,27 $.
-  8. **LLY** (+1,4 %) : Progression régulière, stop sous le plus bas récent.
-  9. **LIN** (+0,4 %) : Position de diversification matériaux, stop à 6,9 % sous le cours.
+## 2. Décisions et Ordres de la Séance
+- **Proposition retenue** : **XOM** (Exxon Mobil) proposée par l'analyste Équilibre (`equilibre-1`).
+- **Justification** : Le secteur Énergie était totalement absent du portefeuille (0%). XOM affiche des fondamentaux très solides (FCF massif de 28,3 Md$, endettement faible de 13%) et bénéficie de la meilleure force relative du marché (+2,0% sur 5 séances).
+- **Ordre planifié** : Achat d'environ 4 853 $ de XOM, avec un stop initial à -5,0% et un take-profit à +10,0%.
 
-## 3. Stratégie & Prochaines Éapes
-- **Aucune action impulsive en séance de suivi** : Portefeuille à 9/10 positions, l'ensemble des thèses est vert et parfaitement sous contrôle.
-- **Prochaine séance (Préparation)** : Analyser les meilleures opportunités Qualité/Équilibre pour réallouer une partie des 39,3 k$ de cash sur un 10ème titre à fort potentiel et sans résultats imminents.
+## 3. Suivi des Prochaines Étape
+- Attendre l'exécution de l'ordre XOM à l'ouverture de New York (15h30 Paris).
+- Suivre les performances des positions existantes lors de la prochaine séance de suivi.
